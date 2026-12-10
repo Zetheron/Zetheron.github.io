@@ -248,6 +248,7 @@ html.js-motion [data-fade].is-inview {
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.06em;
+  white-space: nowrap;
   opacity: 0;
   transform: translate3d(-50%, -50%, 0) scale(0.75);
   transition: opacity 200ms var(--ease-snappy), transform 240ms var(--ease-out-expo);
@@ -329,6 +330,7 @@ html.js-motion [data-fade].is-inview {
   gap: var(--s-3);
 }
 
+.lang-btn,
 .theme-btn {
   display: inline-flex;
   align-items: center;
@@ -340,12 +342,33 @@ html.js-motion [data-fade].is-inview {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.06em;
+  white-space: nowrap;
   cursor: pointer;
   transition: border-color 180ms var(--ease-snappy);
 }
 
+.lang-btn {
+  gap: 5px;
+  padding: 0 12px;
+}
+
+.lang-btn:hover,
 .theme-btn:hover {
   border-color: var(--line-strong);
+}
+
+.lang-opt {
+  color: var(--fg-muted);
+  transition: color 180ms var(--ease-snappy);
+}
+
+.lang-opt.is-active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.lang-sep {
+  color: var(--line-strong);
 }
 
 .theme-dot {
@@ -934,6 +957,23 @@ html.js-motion [data-fade].is-inview {
   color: var(--fg-muted);
 }
 
+.case-repo-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+}
+
+.case-repo-link {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: var(--fg-secondary);
+}
+
 /* ==========================================================================
    02 / High-Contrast Surface Shift Section (Scroll-Scrubbed Manifesto)
    ========================================================================== */
@@ -1139,26 +1179,39 @@ html.js-motion [data-fade].is-inview {
   margin: var(--s-4) 0 var(--s-7);
 }
 
-.client-quote {
+.principles-card {
   padding: var(--s-6);
   background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
   border-left: 3px solid var(--accent);
 }
 
-.client-quote p {
-  font-size: 1.05rem;
-  color: var(--fg);
+.principles-kicker {
+  display: block;
+  color: var(--accent);
   margin-bottom: var(--s-4);
 }
 
-.client-quote footer {
+.principles-list {
   display: flex;
   flex-direction: column;
-  font-size: 0.85rem;
+  gap: var(--s-3);
 }
 
-.client-quote footer span {
-  color: var(--fg-muted);
+.principles-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.98rem;
+  color: var(--fg);
+  line-height: 1.55;
+}
+
+.principles-list li::before {
+  content: '\2014';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-family: var(--font-mono);
 }
 
 .workflow-steps li {
@@ -1418,8 +1471,26 @@ html.js-motion [data-fade].is-inview {
     display: none;
   }
 
+  .header-inner {
+    gap: var(--s-2);
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .lang-btn,
+  .theme-btn,
   .menu-btn {
-    display: inline-block;
+    height: 36px;
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  .menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .main-nav {

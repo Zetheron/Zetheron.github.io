@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zetheron — Independent Web Design &amp; Engineering</title>
-  <meta name="description" content="Freelance web developer &amp; interactive engineer di Jakarta. Membangun website produk teknologi, e-commerce kustom, dan antarmuka berkinerja tinggi." />
+  <title>Zetheron — Independent Mobile &amp; Web Developer</title>
+  <meta
+    name="description"
+    id="metaDescription"
+    content="Independent Mobile &amp; Web Developer di Jakarta. Membangun aplikasi Android berbasis Flutter &amp; Dart serta antarmuka web modern berkinerja tinggi."
+  />
   <script>
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('js-motion');
@@ -16,38 +20,66 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a href="#utama" class="skip-link">Lewati ke konten utama</a>
+  <a href="#utama" class="skip-link" data-i18n="skip_link">Lewati ke konten utama</a>
 
   <!-- Custom Cursor Follower for Case Studies (Desktop Only) -->
   <div class="case-cursor" id="caseCursor" aria-hidden="true">
-    <span>LIHAT DETAIL &nearr;</span>
+    <span id="caseCursorText" data-i18n="cursor_view">LIHAT DETAIL &#8599;</span>
   </div>
 
   <!-- Solid Smart Header (Auto-hides on scroll down, reveals on scroll up) -->
   <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
-      <a href="#" class="brand-logo" aria-label="Zetheron Beranda">
+      <a href="#" class="brand-logo" aria-label="Zetheron Beranda" data-i18n-aria="brand_aria">
         <span class="logo-mark" aria-hidden="true"></span>
         <span class="logo-text">ZETHERON</span>
       </a>
 
-      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
-        <a href="#karya" class="roll-link" data-nav="karya"><span>Karya</span></a>
-        <a href="#layanan" class="roll-link" data-nav="layanan"><span>Layanan</span></a>
-        <a href="#pendekatan" class="roll-link" data-nav="pendekatan"><span>Pendekatan</span></a>
-        <a href="#kontak" class="roll-link" data-nav="kontak"><span>Kontak</span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama" data-i18n-aria="nav_aria">
+        <a href="#karya" class="roll-link" data-nav="karya"><span data-i18n="nav_work">Karya</span></a>
+        <a href="#layanan" class="roll-link" data-nav="layanan"><span data-i18n="nav_services">Layanan</span></a>
+        <a href="#pendekatan" class="roll-link" data-nav="pendekatan"><span data-i18n="nav_approach">Pendekatan</span></a>
+        <a href="#kontak" class="roll-link" data-nav="kontak"><span data-i18n="nav_contact">Kontak</span></a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="theme-btn" id="themeToggle" aria-label="Ganti tema tampilan">
+        <button
+          type="button"
+          class="lang-btn"
+          id="langToggle"
+          aria-label="Ganti bahasa ke Inggris"
+          data-i18n-aria="lang_aria"
+        >
+          <span class="lang-opt is-active" data-lang-opt="id">ID</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang-opt="en">EN</span>
+        </button>
+
+        <button
+          type="button"
+          class="theme-btn"
+          id="themeToggle"
+          aria-label="Ganti tema tampilan"
+          data-i18n-aria="theme_aria"
+        >
           <span class="theme-dot" aria-hidden="true"></span>
           <span id="themeText">TERANG</span>
         </button>
+
         <a href="#kontak" class="btn-cta btn-magnetic hide-sm">
-          <span class="roll-wrap" data-text="Mulai Proyek">Mulai Proyek</span>
+          <span class="roll-wrap" data-text="Mulai Proyek" data-i18n="header_cta">Mulai Proyek</span>
           <span class="cta-arrow" aria-hidden="true">&nearr;</span>
         </a>
-        <button type="button" class="menu-btn" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">
+
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuToggle"
+          aria-label="Buka menu"
+          data-i18n-aria="menu_aria"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
           MENU
         </button>
       </div>
@@ -60,51 +92,55 @@
     <section class="hero-section">
       <div class="wrap">
         <div class="hero-top-row" data-fade>
-          <span class="mono-index">(00) INDEPENDENT WEB DEVELOPER</span>
-          <span class="mono-status">JAKARTA, ID &mdash; <span id="wibClock">WIB</span> &bull; SLOT DES 2026 TERBUKA</span>
+          <span class="mono-index" data-i18n="hero_index">(00) INDEPENDENT MOBILE &amp; WEB DEVELOPER</span>
+          <span class="mono-status">JAKARTA, ID &mdash; <span id="wibClock">WIB</span> &bull; <span data-i18n="hero_status">TERBUKA UNTUK PROYEK BARU</span></span>
         </div>
 
-        <h1 class="hero-display" aria-label="Membangun produk web tajam, cepat, dan berkesan.">
-          <span class="line-mask"><span class="line-inner" style="--line-delay: 40ms">Membangun produk</span></span>
-          <span class="line-mask"><span class="line-inner" style="--line-delay: 120ms">web <em class="accent-word">tajam</em>, cepat,</span></span>
-          <span class="line-mask"><span class="line-inner" style="--line-delay: 200ms">&amp; mudah diskalakan.</span></span>
+        <h1
+          class="hero-display"
+          aria-label="Membangun aplikasi mobile dan web tajam, cepat, dan terstruktur."
+          data-i18n-aria="hero_aria"
+        >
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 40ms" data-i18n="hero_l1">Membangun aplikasi</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 120ms" data-i18n-html="hero_l2">mobile &amp; web <em class="accent-word">tajam</em>,</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 200ms" data-i18n="hero_l3">cepat, &amp; terstruktur.</span></span>
         </h1>
 
         <div class="hero-bottom-grid">
           <div class="hero-lead-col" data-fade style="--delay: 240ms">
-            <p class="hero-lead">
-              Saya membantu startup teknologi, brand ritel modern, dan tim produk merancang serta menulis kode website berkinerja tinggi—menggabungkan ketajaman visual setara studio kreatif dengan arsitektur full-stack yang bersih.
+            <p class="hero-lead" data-i18n="hero_lead">
+              Saya merancang dan menulis kode aplikasi Android berbasis Flutter serta antarmuka web modern berkinerja tinggi—menggabungkan presisi tipografi, gerak interaktif 60fps yang mulus, dan arsitektur kode yang bersih tanpa bloat.
             </p>
           </div>
 
           <div class="hero-cta-col" data-fade style="--delay: 300ms">
             <a href="#kontak" class="btn-primary btn-magnetic">
-              <span class="roll-wrap" data-text="Diskusikan Proyek">Diskusikan Proyek</span>
+              <span class="roll-wrap" data-text="Diskusikan Proyek" data-i18n="hero_cta">Diskusikan Proyek</span>
               <span class="btn-icon" aria-hidden="true">&rarr;</span>
             </a>
             <button type="button" class="btn-outline" id="copyEmailBtn" data-email="zetheron.id@gmail.com">
               <span class="roll-wrap" id="copyEmailLabel" data-text="zetheron.id@gmail.com">zetheron.id@gmail.com</span>
-              <span class="copy-tag">SALIN</span>
+              <span class="copy-tag" data-i18n="copy_tag">SALIN</span>
             </button>
           </div>
         </div>
       </div>
 
-      <!-- SCROLL-EXPANDING INTERACTIVE SHOWREEL STAGE (Outcrowd Signature) -->
+      <!-- SCROLL-EXPANDING INTERACTIVE SHOWREEL STAGE -->
       <div class="showreel-outer">
         <div class="showreel-stage" id="showreelStage">
           <div class="showreel-topbar">
-            <span class="mono-index">INTERACTIVE BUILD REEL &mdash; 2024/2026</span>
-            <span class="mono-index">60 FPS MOTION &bull; LCP &lt; 0.9S</span>
+            <span class="mono-index" data-i18n="reel_top_l">INTERACTIVE BUILD REEL &mdash; MOBILE &amp; WEB</span>
+            <span class="mono-index" data-i18n="reel_top_r">60 FPS MOTION &bull; TARGET LCP &lt; 1.0S</span>
           </div>
 
-          <div class="showreel-canvas" aria-label="Pratinjau sistem antarmuka interaktif">
+          <div class="showreel-canvas" aria-label="Pratinjau sistem antarmuka interaktif" data-i18n-aria="reel_aria">
             <div class="reel-grid">
               <div class="reel-panel reel-panel-main">
-                <div class="reel-kicker">ARSITEKTUR PRODUK DIGITAL</div>
+                <div class="reel-kicker" data-i18n="reel_main_kicker">ARSITEKTUR MOBILE &amp; WEB</div>
                 <div class="reel-big-metric">
-                  <span class="metric-val">99.4</span>
-                  <span class="metric-unit">SKOR PERFORMA PRODUKSI</span>
+                  <span class="metric-val">99+</span>
+                  <span class="metric-unit" data-i18n="reel_metric_unit">TARGET SKOR PERFORMA LIGHTHOUSE</span>
                 </div>
                 <div class="reel-wave" aria-hidden="true">
                   <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -112,17 +148,17 @@
               </div>
 
               <div class="reel-panel reel-panel-side">
-                <div class="reel-kicker">STACK PRODUKSI</div>
+                <div class="reel-kicker" data-i18n="reel_side_kicker">KAPABILITAS INTI</div>
                 <ul class="reel-stack-tags">
-                  <li>Next.js App Router</li>
-                  <li>TypeScript</li>
-                  <li>WebGL / Motion CSS</li>
-                  <li>PostgreSQL</li>
-                  <li>Astro Islands</li>
+                  <li>Flutter / Dart</li>
+                  <li>HTML5 &amp; Modern CSS</li>
+                  <li>JavaScript</li>
+                  <li>Material 3 UI</li>
+                  <li>Performance &amp; Motion</li>
                 </ul>
                 <div class="reel-live-row">
                   <span class="pulse-square" aria-hidden="true"></span>
-                  <span>Zero-bloat semantic code</span>
+                  <span data-i18n="reel_live">Kode semantik bersih tanpa dependensi berat</span>
                 </div>
               </div>
             </div>
@@ -132,81 +168,113 @@
     </section>
 
     <!-- KINETIC TICKER STRIP (Scroll-velocity reactive) -->
-    <div class="marquee-band" aria-label="Keahlian Utama">
+    <div class="marquee-band" aria-label="Keahlian Utama" data-i18n-aria="marquee_aria">
       <div class="marquee-track" id="marqueeTrack">
         <div class="marquee-group">
-          <span>FRONTEND ARCHITECTURE</span><span class="sep">/</span>
-          <span>DESIGN SYSTEMS</span><span class="sep">/</span>
-          <span>SAAS WEB APPS</span><span class="sep">/</span>
-          <span>CUSTOM E-COMMERCE</span><span class="sep">/</span>
-          <span>INTERACTIVE MOTION</span><span class="sep">/</span>
-          <span>TECHNICAL SEO</span><span class="sep">/</span>
+          <span data-i18n="mq_1">FLUTTER &amp; DART</span><span class="sep">/</span>
+          <span data-i18n="mq_2">MATERIAL 3 UI</span><span class="sep">/</span>
+          <span data-i18n="mq_3">OFFLINE-FIRST APPS</span><span class="sep">/</span>
+          <span data-i18n="mq_4">ARSITEKTUR WEB</span><span class="sep">/</span>
+          <span data-i18n="mq_5">INTERACTIVE MOTION</span><span class="sep">/</span>
+          <span data-i18n="mq_6">PERFORMA &amp; AKSESIBILITAS</span><span class="sep">/</span>
         </div>
         <div class="marquee-group" aria-hidden="true">
-          <span>FRONTEND ARCHITECTURE</span><span class="sep">/</span>
-          <span>DESIGN SYSTEMS</span><span class="sep">/</span>
-          <span>SAAS WEB APPS</span><span class="sep">/</span>
-          <span>CUSTOM E-COMMERCE</span><span class="sep">/</span>
-          <span>INTERACTIVE MOTION</span><span class="sep">/</span>
-          <span>TECHNICAL SEO</span><span class="sep">/</span>
+          <span data-i18n="mq_1">FLUTTER &amp; DART</span><span class="sep">/</span>
+          <span data-i18n="mq_2">MATERIAL 3 UI</span><span class="sep">/</span>
+          <span data-i18n="mq_3">OFFLINE-FIRST APPS</span><span class="sep">/</span>
+          <span data-i18n="mq_4">ARSITEKTUR WEB</span><span class="sep">/</span>
+          <span data-i18n="mq_5">INTERACTIVE MOTION</span><span class="sep">/</span>
+          <span data-i18n="mq_6">PERFORMA &amp; AKSESIBILITAS</span><span class="sep">/</span>
         </div>
       </div>
     </div>
 
-    <!-- FEATURED WORKS: Asymmetric Staggered Showcase (Outcrowd Case Study Layout) -->
+    <!-- FEATURED WORKS: Asymmetric Staggered Showcase -->
     <section id="karya" class="section-cases" data-section="karya">
       <div class="wrap">
         <div class="section-header-row">
-          <span class="mono-index">(01) KARYA PILIHAN</span>
+          <span class="mono-index" data-i18n="work_index">(01) KARYA &amp; EKSPLORASI</span>
           <h2 class="section-display">
-            <span class="line-mask"><span class="line-inner">Studi kasus pilihan</span></span>
-            <span class="line-mask"><span class="line-inner">dengan dampak terukur.</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="work_h_l1">Produk rilis nyata</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="work_h_l2">&amp; eksplorasi antarmuka.</span></span>
           </h2>
         </div>
 
         <!-- Row 1: Asymmetric 7-col Left + Offset 5-col Right -->
         <div class="cases-row-asymmetric">
-          <!-- Case 01 (Large 7 Col) -->
+          <!-- Case 01 (Large 7 Col): Zettask -->
           <article class="case-item case-col-7" data-fade>
-            <a href="#kontak" class="case-link" data-case-card>
+            <a
+              href="https://zetheron.github.io/Zettask/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="case-link"
+              data-case-card
+            >
               <div class="case-media theme-vermilion">
                 <div class="case-parallax" data-parallax="0.08">
                   <div class="ui-artboard">
                     <div class="art-head">
-                      <span>KAVA DIRECT // SUBSCRIPTION ENGINE</span>
-                      <span>2026</span>
+                      <span data-i18n="c1_head">ZETTASK // ANDROID PRODUCTIVITY</span>
+                      <span>FLUTTER &bull; M3</span>
                     </div>
-                    <div class="art-title">Roastery-to-Doorstep dalam Satu Layar.</div>
+                    <div class="art-title" data-i18n="c1_art_title">Timeline Harian &amp; To-Do List Offline-First.</div>
                     <div class="art-metrics">
-                      <div><small>KONVERSI SELULER</small><strong>+38.4%</strong></div>
-                      <div><small>WAKTU MUAT</small><strong>0.78 dtk</strong></div>
+                      <div>
+                        <small data-i18n="c1_m1_label">ARSITEKTUR DATA</small>
+                        <strong data-i18n="c1_m1_val">100% Lokal</strong>
+                      </div>
+                      <div>
+                        <small data-i18n="c1_m2_label">INTEGRASI</small>
+                        <strong data-i18n="c1_m2_val">Kalender &amp; Notifikasi</strong>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
               <div class="case-caption">
                 <div class="case-title-group">
-                  <h3>Kava Roastery</h3>
-                  <p>Redesain pengalaman berlangganan kopi D2C &amp; checkout instan Midtrans</p>
+                  <h3>Zettask &#8599;</h3>
+                  <p data-i18n="c1_desc">
+                    Aplikasi offline-first daily timeline &amp; to-do list untuk Android berbasis Flutter &amp; Dart dengan desain Material 3, pengingat lokal, dan integrasi kalender perangkat.
+                  </p>
                 </div>
                 <ul class="case-tags">
-                  <li>Astro</li>
-                  <li>Preact</li>
-                  <li>E-Commerce</li>
+                  <li>Flutter</li>
+                  <li>Dart</li>
+                  <li>Material 3</li>
+                  <li>Offline-First</li>
                 </ul>
               </div>
             </a>
+            <div class="case-repo-bar">
+              <span class="mono-index" data-i18n="c1_repo_label">REPOSITORI SUMBER:</span>
+              <a
+                href="https://github.com/Zetheron/Zettask"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="roll-link case-repo-link"
+              >
+                <span>github.com/Zetheron/Zettask &#8599;</span>
+              </a>
+            </div>
           </article>
 
-          <!-- Case 02 (Offset 5 Col) -->
+          <!-- Case 02 (Offset 5 Col): Zetheron Web System -->
           <article class="case-item case-col-5 case-offset" data-fade style="--delay: 100ms">
-            <a href="#kontak" class="case-link" data-case-card>
+            <a
+              href="https://github.com/Zetheron/Zetheron.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="case-link"
+              data-case-card
+            >
               <div class="case-media theme-slate">
                 <div class="case-parallax" data-parallax="0.08">
                   <div class="ui-artboard artboard-compact">
                     <div class="art-head">
-                      <span>ALUR FINTECH</span>
-                      <span>2025</span>
+                      <span data-i18n="c2_head">ZETHERON // WEB ARCHITECTURE</span>
+                      <span>ZERO-FRAMEWORK</span>
                     </div>
                     <div class="art-bars" aria-hidden="true">
                       <span style="height:35%"></span>
@@ -215,43 +283,47 @@
                       <span style="height:82%"></span>
                       <span style="height:100%"></span>
                     </div>
-                    <div class="art-foot-stat">1.200+ Bisnis Aktif Harian</div>
+                    <div class="art-foot-stat" data-i18n="c2_foot">Dual-Theme &bull; Bilingual ID/EN &bull; 60fps Motion</div>
                   </div>
                 </div>
               </div>
               <div class="case-caption">
                 <div class="case-title-group">
-                  <h3>Alur Cashflow</h3>
-                  <p>Aplikasi web manajemen kas, rekonsiliasi, &amp; faktur otomatis B2B</p>
+                  <h3>Zetheron Web System &#8599;</h3>
+                  <p data-i18n="c2_desc">
+                    Arsitektur landing page portofolio zero-framework dengan performa tinggi, dual theme, dan sistem animasi kinetik berbasis Vanilla JS &amp; Modern CSS.
+                  </p>
                 </div>
                 <ul class="case-tags">
-                  <li>Next.js</li>
-                  <li>TypeScript</li>
-                  <li>PostgreSQL</li>
+                  <li>HTML5</li>
+                  <li>Modern CSS</li>
+                  <li>Vanilla JS</li>
                 </ul>
               </div>
             </a>
           </article>
         </div>
 
-        <!-- Row 2: Full-Width 12-Col Panoramic Case -->
+        <!-- Row 2: Full-Width 12-Col Panoramic Case (Honest Concept / Lab Card) -->
         <article class="case-item case-col-12" data-fade>
           <a href="#kontak" class="case-link" data-case-card>
             <div class="case-media case-media-wide theme-ivory">
               <div class="case-parallax" data-parallax="0.06">
                 <div class="ui-artboard artboard-wide">
                   <div class="wide-left">
-                    <span class="art-kicker">STUDIO NUSA &mdash; MONOGRAF DIGITAL ARSITEKTUR</span>
-                    <h4>Sistem publikasi portofolio resolusi tinggi dengan penghematan ukuran aset 72%.</h4>
+                    <span class="art-kicker" data-i18n="c3_kicker">CONCEPT / LAB &mdash; WEB PRODUCTIVITY &amp; UMKM MICRO-TOOLS</span>
+                    <h4 data-i18n="c3_art_title">
+                      Eksplorasi konsep antarmuka perkakas mikro web dengan fokus kecepatan muat instan dan aksesibilitas tinggi.
+                    </h4>
                   </div>
                   <div class="wide-right">
                     <div class="stat-block">
-                      <span>SKOR LIGHTHOUSE</span>
-                      <strong>100 / 100</strong>
+                      <span data-i18n="c3_s1_label">STATUS</span>
+                      <strong>CONCEPT / LAB</strong>
                     </div>
                     <div class="stat-block">
-                      <span>PIPELINE GAMBAR</span>
-                      <strong>AVIF Otomatis</strong>
+                      <span data-i18n="c3_s2_label">FOKUS UTAMA</span>
+                      <strong data-i18n="c3_s2_val">Cepat &amp; Aksesibel</strong>
                     </div>
                   </div>
                 </div>
@@ -259,13 +331,15 @@
             </div>
             <div class="case-caption">
               <div class="case-title-group">
-                <h3>Studio Nusa Architecture</h3>
-                <p>Website editorial interaktif &amp; Sanity CMS kustom untuk biro arsitektur di Bali</p>
+                <h3 data-i18n="c3_title">Web Productivity &amp; UMKM Micro-Tools</h3>
+                <p data-i18n="c3_desc">
+                  Eksplorasi konsep UI dan purwarupa utilitas web ringan untuk kebutuhan operasional harian—terbuka untuk dikustomisasi menjadi produk bisnis Anda.
+                </p>
               </div>
               <ul class="case-tags">
-                <li>Eleventy</li>
-                <li>Sanity CMS</li>
-                <li>Motion UI</li>
+                <li>CONCEPT / LAB</li>
+                <li>UI Exploration</li>
+                <li>Accessibility</li>
               </ul>
             </div>
           </a>
@@ -273,45 +347,45 @@
       </div>
     </section>
 
-    <!-- CONTRAST SHIFT SECTION (Light Studio Surface): Scroll-Scrubbed Statement + Metrics -->
+    <!-- CONTRAST SHIFT SECTION (Light Studio Surface): Scroll-Scrubbed Statement + Verifiable Commitments -->
     <section id="pendekatan" class="section-light" data-section="pendekatan">
       <div class="wrap">
         <div class="manifesto-grid">
           <div class="manifesto-label">
-            <span class="mono-index">(02) PENDEKATAN KERJA</span>
+            <span class="mono-index" data-i18n="app_index">(02) PENDEKATAN KERJA</span>
           </div>
           <div class="manifesto-body">
             <p class="scrub-text" id="scrubText">
-              Website yang hebat bukan sekadar kumpulan efek visual. Ia harus memuat dalam hitungan milidetik, menyampaikan nilai produk secara instan, dan dibangun di atas kode bersih yang siap tumbuh bersama bisnis Anda.
+              Produk digital yang hebat bukan sekadar kumpulan efek visual. Ia harus memuat dalam hitungan milidetik, terasa intuitif sejak sentuhan pertama, dan dibangun di atas kode bersih yang sepenuhnya menjadi milik Anda.
             </p>
           </div>
         </div>
 
         <div class="metrics-strip" data-draw-border>
           <div class="metric-cell" data-fade>
-            <span class="metric-num" data-counter="5" data-suffix="+">5+</span>
-            <span class="metric-caption">Tahun membangun produk web komersial secara independen</span>
+            <span class="metric-num" data-prefix="&lt; " data-counter="1.0" data-decimals="1" data-suffix="s">&lt; 1.0s</span>
+            <span class="metric-caption" data-i18n="m1_cap">Target waktu muat halaman inti (Largest Contentful Paint)</span>
           </div>
           <div class="metric-cell" data-fade style="--delay: 80ms">
-            <span class="metric-num" data-counter="38" data-suffix="">38</span>
-            <span class="metric-caption">Proyek produksi rilis tepat jadwal bersama startup &amp; brand</span>
+            <span class="metric-num" data-counter="100" data-suffix="%">100%</span>
+            <span class="metric-caption" data-i18n="m2_cap">Hak penuh atas kode sumber &amp; repositori Git diserahkan ke klien</span>
           </div>
           <div class="metric-cell" data-fade style="--delay: 160ms">
-            <span class="metric-num" data-counter="0.8" data-decimals="1" data-suffix="s">0.8s</span>
-            <span class="metric-caption">Rata-rata Largest Contentful Paint (LCP) di jaringan 4G</span>
+            <span class="metric-num" data-prefix="&lt; " data-counter="24" data-suffix="h">&lt; 24h</span>
+            <span class="metric-caption" data-i18n="m3_cap">Respon komunikasi langsung tanpa perantara agensi</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES / CAPABILITIES: Outcrowd-Style Interactive Expandable Rows -->
+    <!-- SERVICES / CAPABILITIES: Interactive Expandable Rows -->
     <section id="layanan" class="section-services" data-section="layanan">
       <div class="wrap">
         <div class="section-header-row">
-          <span class="mono-index">(03) LAYANAN &amp; KAPABILITAS</span>
+          <span class="mono-index" data-i18n="srv_index">(03) LAYANAN &amp; KAPABILITAS</span>
           <h2 class="section-display">
-            <span class="line-mask"><span class="line-inner">Eksekusi menyeluruh</span></span>
-            <span class="line-mask"><span class="line-inner">dari konsep ke produksi.</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="srv_h_l1">Eksekusi menyeluruh</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="srv_h_l2">dari konsep ke produksi.</span></span>
           </h2>
         </div>
 
@@ -320,20 +394,20 @@
           <div class="service-item is-open">
             <button type="button" class="service-trigger" aria-expanded="true">
               <span class="srv-index">01</span>
-              <span class="srv-name">Marketing Website &amp; Interactive Landing Page</span>
-              <span class="srv-duration">2&ndash;3 MINGGU</span>
+              <span class="srv-name" data-i18n="s1_name">Interactive Landing Page &amp; Website Portofolio</span>
+              <span class="srv-duration" data-i18n="s1_dur">1&ndash;3 MINGGU</span>
               <span class="srv-icon" aria-hidden="true">+</span>
             </button>
             <div class="service-panel" aria-hidden="false">
               <div class="service-panel-inner">
-                <p>
-                  Dirancang untuk peluncuran produk SaaS, rebranding perusahaan, atau halaman kampanye dengan fokus konversi tinggi, animasi transisi yang mulus, dan struktur SEO teknis yang solid sejak hari pertama.
+                <p data-i18n="s1_desc">
+                  Perancangan dan pengembangan halaman web produk, profil bisnis, atau portofolio kustom tanpa template lambat—mengutamakan kecepatan muat, tipografi tajam, animasi transisi yang mulus, dan struktur SEO teknis yang rapi.
                 </p>
                 <ul class="srv-deliverables">
-                  <li>Arsitektur Konten &amp; Prototipe Interaktif</li>
-                  <li>Pengembangan Responsif Presisi</li>
-                  <li>Integrasi Headless CMS</li>
-                  <li>Skor Core Web Vitals 95+</li>
+                  <li data-i18n="s1_d1">Arsitektur Konten &amp; Tata Letak Responsif</li>
+                  <li data-i18n="s1_d2">Semantic HTML5, Modern CSS, &amp; Vanilla JS</li>
+                  <li data-i18n="s1_d3">Sistem Dual-Theme &amp; Gerak Interaktif 60fps</li>
+                  <li data-i18n="s1_d4">Optimasi Core Web Vitals &amp; SEO Teknis</li>
                 </ul>
               </div>
             </div>
@@ -343,20 +417,20 @@
           <div class="service-item">
             <button type="button" class="service-trigger" aria-expanded="false">
               <span class="srv-index">02</span>
-              <span class="srv-name">Web Application &amp; Custom SaaS Frontend</span>
-              <span class="srv-duration">4&ndash;8 MINGGU</span>
+              <span class="srv-name" data-i18n="s2_name">Aplikasi Mobile Android (Flutter &amp; Dart)</span>
+              <span class="srv-duration" data-i18n="s2_dur">3&ndash;6 MINGGU</span>
               <span class="srv-icon" aria-hidden="true">+</span>
             </button>
             <div class="service-panel" aria-hidden="true">
               <div class="service-panel-inner">
-                <p>
-                  Pembangunan aplikasi web modern dari MVP hingga skala produksi: portal pelanggan, dasbor analitik real-time, sistem reservasi, serta integrasi API pihak ketiga dan payment gateway Indonesia.
+                <p data-i18n="s2_desc">
+                  Pembangunan aplikasi Android modern dari MVP hingga siap rilis menggunakan Flutter &amp; Dart dengan sistem desain Material 3, arsitektur offline-first yang andal, notifikasi lokal, dan integrasi fitur perangkat.
                 </p>
                 <ul class="srv-deliverables">
-                  <li>Next.js / React + TypeScript</li>
-                  <li>Desain Skema Database &amp; Auth</li>
-                  <li>Komponen Design System Modular</li>
-                  <li>Integrasi Midtrans / Xendit / Stripe</li>
+                  <li data-i18n="s2_d1">Flutter &amp; Dart Modular Architecture</li>
+                  <li data-i18n="s2_d2">Antarmuka Material 3 Terang &amp; Gelap</li>
+                  <li data-i18n="s2_d3">Penyimpanan Lokal Offline-First</li>
+                  <li data-i18n="s2_d4">Build APK / App Bundle Siap Rilis</li>
                 </ul>
               </div>
             </div>
@@ -366,20 +440,20 @@
           <div class="service-item">
             <button type="button" class="service-trigger" aria-expanded="false">
               <span class="srv-index">03</span>
-              <span class="srv-name">Custom E-Commerce &amp; Konversi Checkout</span>
-              <span class="srv-duration">3&ndash;5 MINGGU</span>
+              <span class="srv-name" data-i18n="s3_name">Antarmuka Web Kustom &amp; Micro-Tools</span>
+              <span class="srv-duration" data-i18n="s3_dur">2&ndash;4 MINGGU</span>
               <span class="srv-icon" aria-hidden="true">+</span>
             </button>
             <div class="service-panel" aria-hidden="true">
               <div class="service-panel-inner">
-                <p>
-                  Etalase toko daring bebas template lambat untuk brand D2C yang ingin tampil beda, mempercepat alur pemilihan produk hingga pembayaran, dan meningkatkan nilai pesanan rata-rata.
+                <p data-i18n="s3_desc">
+                  Pembuatan perkakas web ringan, kalkulator operasional, maupun antarmuka produktivitas terfokus yang langsung menjawab kebutuhan pengguna tanpa ketergantungan framework berlebihan.
                 </p>
                 <ul class="srv-deliverables">
-                  <li>Katalog Cepat &amp; Filter Instan</li>
-                  <li>Checkout Satu Halaman</li>
-                  <li>Hitung Ongkir &amp; Stok Real-Time</li>
-                  <li>Analitik Funnel Pembelian</li>
+                  <li data-i18n="s3_d1">Komponen Antarmuka Modular &amp; Aksesibel</li>
+                  <li data-i18n="s3_d2">Manajemen State Ringan &amp; Penyimpanan Lokal</li>
+                  <li data-i18n="s3_d3">Integrasi REST API &amp; Format Ekspor Data</li>
+                  <li data-i18n="s3_d4">Responsif Presisi di Desktop &amp; Ponsel</li>
                 </ul>
               </div>
             </div>
@@ -389,20 +463,20 @@
           <div class="service-item">
             <button type="button" class="service-trigger" aria-expanded="false">
               <span class="srv-index">04</span>
-              <span class="srv-name">Audit Performa, Refactoring, &amp; Retensi Teknis</span>
-              <span class="srv-duration">1&ndash;2 MINGGU</span>
+              <span class="srv-name" data-i18n="s4_name">Audit Performa, Refactoring UI, &amp; Aksesibilitas</span>
+              <span class="srv-duration" data-i18n="s4_dur">1&ndash;2 MINGGU</span>
               <span class="srv-icon" aria-hidden="true">+</span>
             </button>
             <div class="service-panel" aria-hidden="true">
               <div class="service-panel-inner">
-                <p>
-                  Penanganan langsung untuk website bisnis yang terasa berat di perangkat seluler, memangkas ukuran bundel JavaScript berlebih, memperbaiki aksesibilitas, dan kemitraan pengembangan berkelanjutan.
+                <p data-i18n="s4_desc">
+                  Penanganan langsung untuk halaman web atau antarmuka aplikasi yang terasa berat di perangkat seluler: memangkas aset dan skrip berlebih, merapikan struktur kode, serta meningkatkan keterbacaan sesuai standar WCAG.
                 </p>
                 <ul class="srv-deliverables">
-                  <li>Audit Render &amp; Bundle Profiling</li>
-                  <li>Optimasi Query &amp; Caching</li>
-                  <li>Perbaikan Kontras &amp; Navigasi Keyboard</li>
-                  <li>Dukungan Teknis Prioritas</li>
+                  <li data-i18n="s4_d1">Audit Render, Aset, &amp; Beban Skrip</li>
+                  <li data-i18n="s4_d2">Refactoring Struktur HTML/CSS/JS &amp; Widget</li>
+                  <li data-i18n="s4_d3">Perbaikan Kontras Warna &amp; Navigasi Keyboard</li>
+                  <li data-i18n="s4_d4">Dokumentasi Perubahan via Git</li>
                 </ul>
               </div>
             </div>
@@ -411,122 +485,141 @@
       </div>
     </section>
 
-    <!-- PROCESS + CLIENT QUOTE (Asymmetric Sticky Split) -->
+    <!-- PROCESS + ENGINEERING PRINCIPLES (Asymmetric Sticky Split) -->
     <section class="section-workflow">
       <div class="wrap workflow-grid">
         <div class="workflow-sticky">
-          <span class="mono-index">(04) ALUR KERJA</span>
-          <h2 class="workflow-heading">Kolaborasi langsung tanpa birokrasi agensi.</h2>
-          <blockquote class="client-quote">
-            <p>
-              &ldquo;Zetheron mengeksekusi ulang seluruh alur toko online kami dengan kecepatan dan ketelitian luar biasa. Transisi halamannya terasa hidup namun tetap sangat ringan di ponsel.&rdquo;
-            </p>
-            <footer>
-              <strong>Nadia Kusuma</strong>
-              <span>Co-Founder, Kava Roastery</span>
-            </footer>
-          </blockquote>
+          <span class="mono-index" data-i18n="wf_index">(04) ALUR KERJA</span>
+          <h2 class="workflow-heading" data-i18n="wf_heading">Kolaborasi langsung tanpa birokrasi agensi.</h2>
+
+          <div class="principles-card">
+            <span class="mono-index principles-kicker" data-i18n="prin_kicker">STANDAR EKSEKUSI // ENGINEERING PRINCIPLES</span>
+            <ul class="principles-list">
+              <li data-i18n="prin_1">Kode bersih dari nol—tanpa template lambat atau dependensi berlebih.</li>
+              <li data-i18n="prin_2">Kontras tinggi (WCAG AA+), responsif, dan teruji di perangkat nyata.</li>
+              <li data-i18n="prin_3">Serah terima penuh kode sumber dan riwayat repositori via Git.</li>
+            </ul>
+          </div>
         </div>
 
         <ol class="workflow-steps">
           <li data-fade>
-            <span class="wf-num">TAHAP 01</span>
-            <h3>Penyelarasan Target &amp; Spesifikasi</h3>
-            <p>Diskusi terfokus 30 menit untuk memetakan sasaran bisnis, batasan teknis, jadwal rilis mingguan, serta rincian biaya tetap yang transparan.</p>
+            <span class="wf-num" data-i18n="wf1_num">TAHAP 01</span>
+            <h3 data-i18n="wf1_title">Penyelarasan Target &amp; Spesifikasi</h3>
+            <p data-i18n="wf1_desc">Diskusi terfokus untuk memetakan sasaran produk, cakupan fitur inti, jadwal rilis bertahap, serta estimasi pengerjaan yang transparan sejak awal.</p>
           </li>
           <li data-fade>
-            <span class="wf-num">TAHAP 02</span>
-            <h3>Arah Visual, Struktur, &amp; Prototipe Gerak</h3>
-            <p>Menyusun tata letak asimetris, skala tipografi, dan transisi antarmuka langsung di browser agar rasa interaksi nyata dapat diuji sejak awal.</p>
+            <span class="wf-num" data-i18n="wf2_num">TAHAP 02</span>
+            <h3 data-i18n="wf2_title">Arah Visual, Struktur, &amp; Prototipe Interaksi</h3>
+            <p data-i18n="wf2_desc">Menyusun hierarki tipografi, tata letak antarmuka, dan rasa gerak langsung pada kode prototipe agar pengalaman nyata dapat diuji lebih dini.</p>
           </li>
           <li data-fade>
-            <span class="wf-num">TAHAP 03</span>
-            <h3>Pengembangan Produksi &amp; Tautan Staging</h3>
-            <p>Penulisan kode terstruktur dengan pembaruan tautan pratinjau rutin setiap minggu—Anda dapat memantau progres nyata langsung dari perangkat Anda.</p>
+            <span class="wf-num" data-i18n="wf3_num">TAHAP 03</span>
+            <h3 data-i18n="wf3_title">Pengembangan Produksi &amp; Pratinjau Berkala</h3>
+            <p data-i18n="wf3_desc">Penulisan kode terstruktur disertai pembaruan tautan staging atau build APK berkala sehingga Anda dapat memantau progres langsung dari perangkat Anda.</p>
           </li>
           <li data-fade>
-            <span class="wf-num">TAHAP 04</span>
-            <h3>Peluncuran, Serah Terima Git, &amp; Garansi 30 Hari</h3>
-            <p>Deployment ke domain utama, penyerahan hak penuh kode sumber &amp; akun infrastruktur kepada tim Anda, disertai garansi pemeliharaan pasca-rilis.</p>
+            <span class="wf-num" data-i18n="wf4_num">TAHAP 04</span>
+            <h3 data-i18n="wf4_title">Rilis, Serah Terima Git, &amp; Dukungan Pasca-Rilis</h3>
+            <p data-i18n="wf4_desc">Deployment akhir, penyerahan penuh hak kode sumber &amp; repositori Git kepada Anda, dilengkapi panduan teknis dan pendampingan pasca-peluncuran.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- CONTACT / OVERSIZED OUTCROWD CTA FOOTER -->
+    <!-- CONTACT / OVERSIZED CTA FOOTER -->
     <section id="kontak" class="section-contact" data-section="kontak">
       <div class="wrap">
         <div class="contact-hero">
-          <span class="mono-index">(05) MULAI KOLABORASI</span>
+          <span class="mono-index" data-i18n="ct_index">(05) MULAI KOLABORASI</span>
           <h2 class="contact-giant">
-            <span class="line-mask"><span class="line-inner">Punya ide produk?</span></span>
-            <span class="line-mask"><span class="line-inner"><em class="accent-word">Mari wujudkan.</em></span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="ct_h_l1">Punya ide produk?</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n-html="ct_h_l2"><em class="accent-word">Mari wujudkan.</em></span></span>
           </h2>
         </div>
 
         <div class="contact-split">
           <div class="contact-direct" data-fade>
-            <p class="contact-intro">
-              Kirimkan ringkasan singkat mengenai proyek, jadwal target, atau tautan website yang ingin ditingkatkan. Saya membalas setiap pesan secara pribadi dalam waktu kurang dari 24 jam kerja.
+            <p class="contact-intro" data-i18n="ct_intro">
+              Kirimkan ringkasan singkat mengenai ide aplikasi Android, kebutuhan website, atau proyek yang ingin ditingkatkan. Saya membalas setiap pesan secara langsung dalam waktu kurang dari 24 jam.
             </p>
 
             <div class="direct-channels">
               <div class="channel-block">
-                <span class="mono-index">SUREL LANGSUNG</span>
+                <span class="mono-index" data-i18n="ct_email_label">SUREL LANGSUNG</span>
                 <a href="mailto:zetheron.id@gmail.com" class="channel-link">zetheron.id@gmail.com &nearr;</a>
               </div>
               <div class="channel-block">
-                <span class="mono-index">WHATSAPP</span>
-                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="channel-link">+62 812-3456-7890 &nearr;</a>
+                <span class="mono-index" data-i18n="ct_github_label">GITHUB &amp; REPOSITORI</span>
+                <a href="https://github.com/Zetheron" target="_blank" rel="noopener noreferrer" class="channel-link">github.com/Zetheron &nearr;</a>
               </div>
-              <div class="channel-socials">
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>GitHub &nearr;</span></a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>LinkedIn &nearr;</span></a>
-                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>Dribbble &nearr;</span></a>
-              </div>
+              <!-- Tambahkan kanal terverifikasi lainnya (mis. WhatsApp / LinkedIn) di sini bila sudah aktif -->
             </div>
           </div>
 
           <form class="project-form" id="contactForm" data-fade style="--delay: 100ms">
             <div class="form-grid-2">
               <div class="input-wrap">
-                <label for="name">NAMA LENGKAP</label>
-                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Nama Anda" />
+                <label for="name" data-i18n="f_name_label">NAMA LENGKAP</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  placeholder="Nama Anda"
+                  data-i18n-placeholder="f_name_ph"
+                />
               </div>
               <div class="input-wrap">
-                <label for="email">EMAIL KERJA</label>
-                <input type="email" id="email" name="email" required autocomplete="email" placeholder="nama@perusahaan.com" />
+                <label for="email" data-i18n="f_email_label">ALAMAT EMAIL</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="nama@domain.com"
+                  data-i18n-placeholder="f_email_ph"
+                />
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="input-wrap">
-                <label for="service">JENIS KEBUTUHAN</label>
+                <label for="service" data-i18n="f_srv_label">JENIS KEBUTUHAN</label>
                 <select id="service" name="service">
-                  <option value="Marketing Website / Landing Page">Marketing Website / Landing Page</option>
-                  <option value="Web Application / SaaS">Web Application / SaaS</option>
-                  <option value="Custom E-Commerce">Custom E-Commerce</option>
-                  <option value="Audit Performa & Refactoring">Audit Performa &amp; Refactoring</option>
+                  <option value="Interactive Landing Page / Website" data-i18n="f_srv_1">Interactive Landing Page / Website</option>
+                  <option value="Aplikasi Android (Flutter & Dart)" data-i18n="f_srv_2">Aplikasi Android (Flutter &amp; Dart)</option>
+                  <option value="Antarmuka Web Kustom / Micro-Tools" data-i18n="f_srv_3">Antarmuka Web Kustom / Micro-Tools</option>
+                  <option value="Audit Performa & Refactoring UI" data-i18n="f_srv_4">Audit Performa &amp; Refactoring UI</option>
                 </select>
               </div>
               <div class="input-wrap">
-                <label for="budget">ESTIMASI TIMELINE</label>
+                <label for="budget" data-i18n="f_time_label">ESTIMASI TIMELINE</label>
                 <select id="budget" name="budget">
-                  <option value="Segera (Bulan Ini)">Segera (Bulan Ini)</option>
-                  <option value="1 - 2 Bulan ke Depan">1 &ndash; 2 Bulan ke Depan</option>
-                  <option value="Fleksibel / Diskusi Awal">Fleksibel / Diskusi Awal</option>
+                  <option value="Segera (Bulan Ini)" data-i18n="f_time_1">Segera (Bulan Ini)</option>
+                  <option value="1 - 2 Bulan ke Depan" data-i18n="f_time_2">1 &ndash; 2 Bulan ke Depan</option>
+                  <option value="Fleksibel / Diskusi Awal" data-i18n="f_time_3">Fleksibel / Diskusi Awal</option>
                 </select>
               </div>
             </div>
 
             <div class="input-wrap">
-              <label for="message">RINGKASAN PROYEK</label>
-              <textarea id="message" name="message" rows="4" required placeholder="Ceritakan tujuan bisnis, fitur utama, atau tantangan website Anda saat ini..."></textarea>
+              <label for="message" data-i18n="f_msg_label">RINGKASAN PROYEK</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Ceritakan tujuan produk, fitur utama, atau tantangan antarmuka Anda saat ini..."
+                data-i18n-placeholder="f_msg_ph"
+              ></textarea>
             </div>
 
             <div class="form-submit-row">
               <button type="submit" class="btn-primary btn-magnetic">
-                <span class="roll-wrap" data-text="Kirim Brief Proyek">Kirim Brief Proyek</span>
+                <span class="roll-wrap" data-text="Kirim Brief Proyek" data-i18n="f_submit">Kirim Brief Proyek</span>
                 <span class="btn-icon" aria-hidden="true">&rarr;</span>
               </button>
               <p class="form-msg" id="formStatus" role="status" aria-live="polite"></p>
@@ -539,8 +632,8 @@
 
   <footer class="site-footer">
     <div class="wrap footer-bar">
-      <span>&copy; <span id="year">2026</span> ZETHERON &mdash; INDEPENDENT WEB DEVELOPMENT</span>
-      <a href="#" class="back-top roll-link"><span>KEMBALI KE ATAS &uarr;</span></a>
+      <span>&copy; <span id="year">2026</span> ZETHERON &mdash; <span data-i18n="footer_role">INDEPENDENT MOBILE &amp; WEB DEVELOPER</span></span>
+      <a href="#" class="back-top roll-link"><span data-i18n="footer_top">KEMBALI KE ATAS &uarr;</span></a>
     </div>
   </footer>
 
