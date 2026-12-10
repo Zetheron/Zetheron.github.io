@@ -1,0 +1,2499 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+index.html
+script.js
+SKILL.md
+styles.css
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="index.html">
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zetheron — Independent Web Design &amp; Engineering</title>
+  <meta name="description" content="Freelance web developer &amp; interactive engineer di Jakarta. Membangun website produk teknologi, e-commerce kustom, dan antarmuka berkinerja tinggi." />
+  <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('js-motion');
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#utama" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Custom Cursor Follower for Case Studies (Desktop Only) -->
+  <div class="case-cursor" id="caseCursor" aria-hidden="true">
+    <span>LIHAT DETAIL &nearr;</span>
+  </div>
+
+  <!-- Solid Smart Header (Auto-hides on scroll down, reveals on scroll up) -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="#" class="brand-logo" aria-label="Zetheron Beranda">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">ZETHERON</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <a href="#karya" class="roll-link" data-nav="karya"><span>Karya</span></a>
+        <a href="#layanan" class="roll-link" data-nav="layanan"><span>Layanan</span></a>
+        <a href="#pendekatan" class="roll-link" data-nav="pendekatan"><span>Pendekatan</span></a>
+        <a href="#kontak" class="roll-link" data-nav="kontak"><span>Kontak</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Ganti tema tampilan">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="themeText">TERANG</span>
+        </button>
+        <a href="#kontak" class="btn-cta btn-magnetic hide-sm">
+          <span class="roll-wrap" data-text="Mulai Proyek">Mulai Proyek</span>
+          <span class="cta-arrow" aria-hidden="true">&nearr;</span>
+        </a>
+        <button type="button" class="menu-btn" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">
+          MENU
+        </button>
+      </div>
+    </div>
+    <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+  </header>
+
+  <main id="utama">
+    <!-- HERO: Oversized Tight-Tracked Kinetic Display + Asymmetric Meta -->
+    <section class="hero-section">
+      <div class="wrap">
+        <div class="hero-top-row" data-fade>
+          <span class="mono-index">(00) INDEPENDENT WEB DEVELOPER</span>
+          <span class="mono-status">JAKARTA, ID &mdash; <span id="wibClock">WIB</span> &bull; SLOT DES 2026 TERBUKA</span>
+        </div>
+
+        <h1 class="hero-display" aria-label="Membangun produk web tajam, cepat, dan berkesan.">
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 40ms">Membangun produk</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 120ms">web <em class="accent-word">tajam</em>, cepat,</span></span>
+          <span class="line-mask"><span class="line-inner" style="--line-delay: 200ms">&amp; mudah diskalakan.</span></span>
+        </h1>
+
+        <div class="hero-bottom-grid">
+          <div class="hero-lead-col" data-fade style="--delay: 240ms">
+            <p class="hero-lead">
+              Saya membantu startup teknologi, brand ritel modern, dan tim produk merancang serta menulis kode website berkinerja tinggi—menggabungkan ketajaman visual setara studio kreatif dengan arsitektur full-stack yang bersih.
+            </p>
+          </div>
+
+          <div class="hero-cta-col" data-fade style="--delay: 300ms">
+            <a href="#kontak" class="btn-primary btn-magnetic">
+              <span class="roll-wrap" data-text="Diskusikan Proyek">Diskusikan Proyek</span>
+              <span class="btn-icon" aria-hidden="true">&rarr;</span>
+            </a>
+            <button type="button" class="btn-outline" id="copyEmailBtn" data-email="zetheron.id@gmail.com">
+              <span class="roll-wrap" id="copyEmailLabel" data-text="zetheron.id@gmail.com">zetheron.id@gmail.com</span>
+              <span class="copy-tag">SALIN</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCROLL-EXPANDING INTERACTIVE SHOWREEL STAGE (Outcrowd Signature) -->
+      <div class="showreel-outer">
+        <div class="showreel-stage" id="showreelStage">
+          <div class="showreel-topbar">
+            <span class="mono-index">INTERACTIVE BUILD REEL &mdash; 2024/2026</span>
+            <span class="mono-index">60 FPS MOTION &bull; LCP &lt; 0.9S</span>
+          </div>
+
+          <div class="showreel-canvas" aria-label="Pratinjau sistem antarmuka interaktif">
+            <div class="reel-grid">
+              <div class="reel-panel reel-panel-main">
+                <div class="reel-kicker">ARSITEKTUR PRODUK DIGITAL</div>
+                <div class="reel-big-metric">
+                  <span class="metric-val">99.4</span>
+                  <span class="metric-unit">SKOR PERFORMA PRODUKSI</span>
+                </div>
+                <div class="reel-wave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <div class="reel-panel reel-panel-side">
+                <div class="reel-kicker">STACK PRODUKSI</div>
+                <ul class="reel-stack-tags">
+                  <li>Next.js App Router</li>
+                  <li>TypeScript</li>
+                  <li>WebGL / Motion CSS</li>
+                  <li>PostgreSQL</li>
+                  <li>Astro Islands</li>
+                </ul>
+                <div class="reel-live-row">
+                  <span class="pulse-square" aria-hidden="true"></span>
+                  <span>Zero-bloat semantic code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC TICKER STRIP (Scroll-velocity reactive) -->
+    <div class="marquee-band" aria-label="Keahlian Utama">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>FRONTEND ARCHITECTURE</span><span class="sep">/</span>
+          <span>DESIGN SYSTEMS</span><span class="sep">/</span>
+          <span>SAAS WEB APPS</span><span class="sep">/</span>
+          <span>CUSTOM E-COMMERCE</span><span class="sep">/</span>
+          <span>INTERACTIVE MOTION</span><span class="sep">/</span>
+          <span>TECHNICAL SEO</span><span class="sep">/</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>FRONTEND ARCHITECTURE</span><span class="sep">/</span>
+          <span>DESIGN SYSTEMS</span><span class="sep">/</span>
+          <span>SAAS WEB APPS</span><span class="sep">/</span>
+          <span>CUSTOM E-COMMERCE</span><span class="sep">/</span>
+          <span>INTERACTIVE MOTION</span><span class="sep">/</span>
+          <span>TECHNICAL SEO</span><span class="sep">/</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED WORKS: Asymmetric Staggered Showcase (Outcrowd Case Study Layout) -->
+    <section id="karya" class="section-cases" data-section="karya">
+      <div class="wrap">
+        <div class="section-header-row">
+          <span class="mono-index">(01) KARYA PILIHAN</span>
+          <h2 class="section-display">
+            <span class="line-mask"><span class="line-inner">Studi kasus pilihan</span></span>
+            <span class="line-mask"><span class="line-inner">dengan dampak terukur.</span></span>
+          </h2>
+        </div>
+
+        <!-- Row 1: Asymmetric 7-col Left + Offset 5-col Right -->
+        <div class="cases-row-asymmetric">
+          <!-- Case 01 (Large 7 Col) -->
+          <article class="case-item case-col-7" data-fade>
+            <a href="#kontak" class="case-link" data-case-card>
+              <div class="case-media theme-vermilion">
+                <div class="case-parallax" data-parallax="0.08">
+                  <div class="ui-artboard">
+                    <div class="art-head">
+                      <span>KAVA DIRECT // SUBSCRIPTION ENGINE</span>
+                      <span>2026</span>
+                    </div>
+                    <div class="art-title">Roastery-to-Doorstep dalam Satu Layar.</div>
+                    <div class="art-metrics">
+                      <div><small>KONVERSI SELULER</small><strong>+38.4%</strong></div>
+                      <div><small>WAKTU MUAT</small><strong>0.78 dtk</strong></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="case-caption">
+                <div class="case-title-group">
+                  <h3>Kava Roastery</h3>
+                  <p>Redesain pengalaman berlangganan kopi D2C &amp; checkout instan Midtrans</p>
+                </div>
+                <ul class="case-tags">
+                  <li>Astro</li>
+                  <li>Preact</li>
+                  <li>E-Commerce</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+
+          <!-- Case 02 (Offset 5 Col) -->
+          <article class="case-item case-col-5 case-offset" data-fade style="--delay: 100ms">
+            <a href="#kontak" class="case-link" data-case-card>
+              <div class="case-media theme-slate">
+                <div class="case-parallax" data-parallax="0.08">
+                  <div class="ui-artboard artboard-compact">
+                    <div class="art-head">
+                      <span>ALUR FINTECH</span>
+                      <span>2025</span>
+                    </div>
+                    <div class="art-bars" aria-hidden="true">
+                      <span style="height:35%"></span>
+                      <span style="height:58%"></span>
+                      <span style="height:48%"></span>
+                      <span style="height:82%"></span>
+                      <span style="height:100%"></span>
+                    </div>
+                    <div class="art-foot-stat">1.200+ Bisnis Aktif Harian</div>
+                  </div>
+                </div>
+              </div>
+              <div class="case-caption">
+                <div class="case-title-group">
+                  <h3>Alur Cashflow</h3>
+                  <p>Aplikasi web manajemen kas, rekonsiliasi, &amp; faktur otomatis B2B</p>
+                </div>
+                <ul class="case-tags">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>PostgreSQL</li>
+                </ul>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <!-- Row 2: Full-Width 12-Col Panoramic Case -->
+        <article class="case-item case-col-12" data-fade>
+          <a href="#kontak" class="case-link" data-case-card>
+            <div class="case-media case-media-wide theme-ivory">
+              <div class="case-parallax" data-parallax="0.06">
+                <div class="ui-artboard artboard-wide">
+                  <div class="wide-left">
+                    <span class="art-kicker">STUDIO NUSA &mdash; MONOGRAF DIGITAL ARSITEKTUR</span>
+                    <h4>Sistem publikasi portofolio resolusi tinggi dengan penghematan ukuran aset 72%.</h4>
+                  </div>
+                  <div class="wide-right">
+                    <div class="stat-block">
+                      <span>SKOR LIGHTHOUSE</span>
+                      <strong>100 / 100</strong>
+                    </div>
+                    <div class="stat-block">
+                      <span>PIPELINE GAMBAR</span>
+                      <strong>AVIF Otomatis</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-caption">
+              <div class="case-title-group">
+                <h3>Studio Nusa Architecture</h3>
+                <p>Website editorial interaktif &amp; Sanity CMS kustom untuk biro arsitektur di Bali</p>
+              </div>
+              <ul class="case-tags">
+                <li>Eleventy</li>
+                <li>Sanity CMS</li>
+                <li>Motion UI</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTRAST SHIFT SECTION (Light Studio Surface): Scroll-Scrubbed Statement + Metrics -->
+    <section id="pendekatan" class="section-light" data-section="pendekatan">
+      <div class="wrap">
+        <div class="manifesto-grid">
+          <div class="manifesto-label">
+            <span class="mono-index">(02) PENDEKATAN KERJA</span>
+          </div>
+          <div class="manifesto-body">
+            <p class="scrub-text" id="scrubText">
+              Website yang hebat bukan sekadar kumpulan efek visual. Ia harus memuat dalam hitungan milidetik, menyampaikan nilai produk secara instan, dan dibangun di atas kode bersih yang siap tumbuh bersama bisnis Anda.
+            </p>
+          </div>
+        </div>
+
+        <div class="metrics-strip" data-draw-border>
+          <div class="metric-cell" data-fade>
+            <span class="metric-num" data-counter="5" data-suffix="+">5+</span>
+            <span class="metric-caption">Tahun membangun produk web komersial secara independen</span>
+          </div>
+          <div class="metric-cell" data-fade style="--delay: 80ms">
+            <span class="metric-num" data-counter="38" data-suffix="">38</span>
+            <span class="metric-caption">Proyek produksi rilis tepat jadwal bersama startup &amp; brand</span>
+          </div>
+          <div class="metric-cell" data-fade style="--delay: 160ms">
+            <span class="metric-num" data-counter="0.8" data-decimals="1" data-suffix="s">0.8s</span>
+            <span class="metric-caption">Rata-rata Largest Contentful Paint (LCP) di jaringan 4G</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CAPABILITIES: Outcrowd-Style Interactive Expandable Rows -->
+    <section id="layanan" class="section-services" data-section="layanan">
+      <div class="wrap">
+        <div class="section-header-row">
+          <span class="mono-index">(03) LAYANAN &amp; KAPABILITAS</span>
+          <h2 class="section-display">
+            <span class="line-mask"><span class="line-inner">Eksekusi menyeluruh</span></span>
+            <span class="line-mask"><span class="line-inner">dari konsep ke produksi.</span></span>
+          </h2>
+        </div>
+
+        <div class="service-accordion" data-draw-border>
+          <!-- Discipline 01 -->
+          <div class="service-item is-open">
+            <button type="button" class="service-trigger" aria-expanded="true">
+              <span class="srv-index">01</span>
+              <span class="srv-name">Marketing Website &amp; Interactive Landing Page</span>
+              <span class="srv-duration">2&ndash;3 MINGGU</span>
+              <span class="srv-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel" aria-hidden="false">
+              <div class="service-panel-inner">
+                <p>
+                  Dirancang untuk peluncuran produk SaaS, rebranding perusahaan, atau halaman kampanye dengan fokus konversi tinggi, animasi transisi yang mulus, dan struktur SEO teknis yang solid sejak hari pertama.
+                </p>
+                <ul class="srv-deliverables">
+                  <li>Arsitektur Konten &amp; Prototipe Interaktif</li>
+                  <li>Pengembangan Responsif Presisi</li>
+                  <li>Integrasi Headless CMS</li>
+                  <li>Skor Core Web Vitals 95+</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discipline 02 -->
+          <div class="service-item">
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="srv-index">02</span>
+              <span class="srv-name">Web Application &amp; Custom SaaS Frontend</span>
+              <span class="srv-duration">4&ndash;8 MINGGU</span>
+              <span class="srv-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel" aria-hidden="true">
+              <div class="service-panel-inner">
+                <p>
+                  Pembangunan aplikasi web modern dari MVP hingga skala produksi: portal pelanggan, dasbor analitik real-time, sistem reservasi, serta integrasi API pihak ketiga dan payment gateway Indonesia.
+                </p>
+                <ul class="srv-deliverables">
+                  <li>Next.js / React + TypeScript</li>
+                  <li>Desain Skema Database &amp; Auth</li>
+                  <li>Komponen Design System Modular</li>
+                  <li>Integrasi Midtrans / Xendit / Stripe</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discipline 03 -->
+          <div class="service-item">
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="srv-index">03</span>
+              <span class="srv-name">Custom E-Commerce &amp; Konversi Checkout</span>
+              <span class="srv-duration">3&ndash;5 MINGGU</span>
+              <span class="srv-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel" aria-hidden="true">
+              <div class="service-panel-inner">
+                <p>
+                  Etalase toko daring bebas template lambat untuk brand D2C yang ingin tampil beda, mempercepat alur pemilihan produk hingga pembayaran, dan meningkatkan nilai pesanan rata-rata.
+                </p>
+                <ul class="srv-deliverables">
+                  <li>Katalog Cepat &amp; Filter Instan</li>
+                  <li>Checkout Satu Halaman</li>
+                  <li>Hitung Ongkir &amp; Stok Real-Time</li>
+                  <li>Analitik Funnel Pembelian</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Discipline 04 -->
+          <div class="service-item">
+            <button type="button" class="service-trigger" aria-expanded="false">
+              <span class="srv-index">04</span>
+              <span class="srv-name">Audit Performa, Refactoring, &amp; Retensi Teknis</span>
+              <span class="srv-duration">1&ndash;2 MINGGU</span>
+              <span class="srv-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="service-panel" aria-hidden="true">
+              <div class="service-panel-inner">
+                <p>
+                  Penanganan langsung untuk website bisnis yang terasa berat di perangkat seluler, memangkas ukuran bundel JavaScript berlebih, memperbaiki aksesibilitas, dan kemitraan pengembangan berkelanjutan.
+                </p>
+                <ul class="srv-deliverables">
+                  <li>Audit Render &amp; Bundle Profiling</li>
+                  <li>Optimasi Query &amp; Caching</li>
+                  <li>Perbaikan Kontras &amp; Navigasi Keyboard</li>
+                  <li>Dukungan Teknis Prioritas</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS + CLIENT QUOTE (Asymmetric Sticky Split) -->
+    <section class="section-workflow">
+      <div class="wrap workflow-grid">
+        <div class="workflow-sticky">
+          <span class="mono-index">(04) ALUR KERJA</span>
+          <h2 class="workflow-heading">Kolaborasi langsung tanpa birokrasi agensi.</h2>
+          <blockquote class="client-quote">
+            <p>
+              &ldquo;Zetheron mengeksekusi ulang seluruh alur toko online kami dengan kecepatan dan ketelitian luar biasa. Transisi halamannya terasa hidup namun tetap sangat ringan di ponsel.&rdquo;
+            </p>
+            <footer>
+              <strong>Nadia Kusuma</strong>
+              <span>Co-Founder, Kava Roastery</span>
+            </footer>
+          </blockquote>
+        </div>
+
+        <ol class="workflow-steps">
+          <li data-fade>
+            <span class="wf-num">TAHAP 01</span>
+            <h3>Penyelarasan Target &amp; Spesifikasi</h3>
+            <p>Diskusi terfokus 30 menit untuk memetakan sasaran bisnis, batasan teknis, jadwal rilis mingguan, serta rincian biaya tetap yang transparan.</p>
+          </li>
+          <li data-fade>
+            <span class="wf-num">TAHAP 02</span>
+            <h3>Arah Visual, Struktur, &amp; Prototipe Gerak</h3>
+            <p>Menyusun tata letak asimetris, skala tipografi, dan transisi antarmuka langsung di browser agar rasa interaksi nyata dapat diuji sejak awal.</p>
+          </li>
+          <li data-fade>
+            <span class="wf-num">TAHAP 03</span>
+            <h3>Pengembangan Produksi &amp; Tautan Staging</h3>
+            <p>Penulisan kode terstruktur dengan pembaruan tautan pratinjau rutin setiap minggu—Anda dapat memantau progres nyata langsung dari perangkat Anda.</p>
+          </li>
+          <li data-fade>
+            <span class="wf-num">TAHAP 04</span>
+            <h3>Peluncuran, Serah Terima Git, &amp; Garansi 30 Hari</h3>
+            <p>Deployment ke domain utama, penyerahan hak penuh kode sumber &amp; akun infrastruktur kepada tim Anda, disertai garansi pemeliharaan pasca-rilis.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT / OVERSIZED OUTCROWD CTA FOOTER -->
+    <section id="kontak" class="section-contact" data-section="kontak">
+      <div class="wrap">
+        <div class="contact-hero">
+          <span class="mono-index">(05) MULAI KOLABORASI</span>
+          <h2 class="contact-giant">
+            <span class="line-mask"><span class="line-inner">Punya ide produk?</span></span>
+            <span class="line-mask"><span class="line-inner"><em class="accent-word">Mari wujudkan.</em></span></span>
+          </h2>
+        </div>
+
+        <div class="contact-split">
+          <div class="contact-direct" data-fade>
+            <p class="contact-intro">
+              Kirimkan ringkasan singkat mengenai proyek, jadwal target, atau tautan website yang ingin ditingkatkan. Saya membalas setiap pesan secara pribadi dalam waktu kurang dari 24 jam kerja.
+            </p>
+
+            <div class="direct-channels">
+              <div class="channel-block">
+                <span class="mono-index">SUREL LANGSUNG</span>
+                <a href="mailto:zetheron.id@gmail.com" class="channel-link">zetheron.id@gmail.com &nearr;</a>
+              </div>
+              <div class="channel-block">
+                <span class="mono-index">WHATSAPP</span>
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="channel-link">+62 812-3456-7890 &nearr;</a>
+              </div>
+              <div class="channel-socials">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>GitHub &nearr;</span></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>LinkedIn &nearr;</span></a>
+                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="roll-link"><span>Dribbble &nearr;</span></a>
+              </div>
+            </div>
+          </div>
+
+          <form class="project-form" id="contactForm" data-fade style="--delay: 100ms">
+            <div class="form-grid-2">
+              <div class="input-wrap">
+                <label for="name">NAMA LENGKAP</label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Nama Anda" />
+              </div>
+              <div class="input-wrap">
+                <label for="email">EMAIL KERJA</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="nama@perusahaan.com" />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="input-wrap">
+                <label for="service">JENIS KEBUTUHAN</label>
+                <select id="service" name="service">
+                  <option value="Marketing Website / Landing Page">Marketing Website / Landing Page</option>
+                  <option value="Web Application / SaaS">Web Application / SaaS</option>
+                  <option value="Custom E-Commerce">Custom E-Commerce</option>
+                  <option value="Audit Performa & Refactoring">Audit Performa &amp; Refactoring</option>
+                </select>
+              </div>
+              <div class="input-wrap">
+                <label for="budget">ESTIMASI TIMELINE</label>
+                <select id="budget" name="budget">
+                  <option value="Segera (Bulan Ini)">Segera (Bulan Ini)</option>
+                  <option value="1 - 2 Bulan ke Depan">1 &ndash; 2 Bulan ke Depan</option>
+                  <option value="Fleksibel / Diskusi Awal">Fleksibel / Diskusi Awal</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="input-wrap">
+              <label for="message">RINGKASAN PROYEK</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Ceritakan tujuan bisnis, fitur utama, atau tantangan website Anda saat ini..."></textarea>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-primary btn-magnetic">
+                <span class="roll-wrap" data-text="Kirim Brief Proyek">Kirim Brief Proyek</span>
+                <span class="btn-icon" aria-hidden="true">&rarr;</span>
+              </button>
+              <p class="form-msg" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <span>&copy; <span id="year">2026</span> ZETHERON &mdash; INDEPENDENT WEB DEVELOPMENT</span>
+      <a href="#" class="back-top roll-link"><span>KEMBALI KE ATAS &uarr;</span></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+</file>
+
+<file path="script.js">
+(function () {
+  const root = document.documentElement;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const siteHeader = document.getElementById('siteHeader');
+  const scrollLine = document.getElementById('scrollLine');
+  const themeToggle = document.getElementById('themeToggle');
+  const themeText = document.getElementById('themeText');
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+  const showreelStage = document.getElementById('showreelStage');
+  const marqueeTrack = document.getElementById('marqueeTrack');
+  const scrubText = document.getElementById('scrubText');
+  const caseCursor = document.getElementById('caseCursor');
+  const copyEmailBtn = document.getElementById('copyEmailBtn');
+  const copyEmailLabel = document.getElementById('copyEmailLabel');
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  const wibClock = document.getElementById('wibClock');
+  const yearEl = document.getElementById('year');
+
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
+
+  // 1. Clone text for dual-layer Outcrowd rolling links
+  document.querySelectorAll('.roll-link span').forEach((span) => {
+    span.setAttribute('data-clone', span.textContent || '');
+  });
+
+  // 2. Theme Toggle (Default Dark Outcrowd Studio, switchable to High-Contrast Light)
+  function setTheme(mode) {
+    root.setAttribute('data-theme', mode);
+    if (themeText) {
+      themeText.textContent = mode === 'dark' ? 'TERANG' : 'GELAP';
+    }
+  }
+
+  const savedTheme = localStorage.getItem('outcrowd-rp-theme');
+  setTheme(savedTheme || 'dark');
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      setTheme(next);
+      localStorage.setItem('outcrowd-rp-theme', next);
+    });
+  }
+
+  // 3. Live Jakarta WIB Clock
+  function tickClock() {
+    if (!wibClock) return;
+    try {
+      const formatted = new Intl.DateTimeFormat('id-ID', {
+        timeZone: 'Asia/Jakarta',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).format(new Date());
+      wibClock.textContent = `${formatted} WIB`;
+    } catch {
+      wibClock.textContent = 'UTC+7';
+    }
+  }
+  tickClock();
+  setInterval(tickClock, 30000);
+
+  // 4. Mobile Menu
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener('click', () => {
+      const open = mainNav.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.textContent = open ? 'TUTUP' : 'MENU';
+    });
+
+    mainNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = 'MENU';
+      });
+    });
+  }
+
+  // 5. Split-Line Masked Reveals, Fade Blocks & Metric Counters
+  const lineContainers = document.querySelectorAll('.hero-display, .section-display, .contact-giant');
+  const fadeBlocks = document.querySelectorAll('[data-fade]');
+  const counters = document.querySelectorAll('[data-counter]');
+
+  function runCounter(el) {
+    if (el.dataset.done === '1') return;
+    el.dataset.done = '1';
+
+    const target = parseFloat(el.dataset.counter || '0');
+    const decimals = parseInt(el.dataset.decimals || '0', 10);
+    const suffix = el.dataset.suffix || '';
+
+    if (reducedMotion) {
+      el.textContent = `${target.toFixed(decimals)}${suffix}`;
+      return;
+    }
+
+    const duration = 950;
+    const start = performance.now();
+
+    function frame(now) {
+      const t = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - t, 4);
+      el.textContent = `${(target * eased).toFixed(decimals)}${suffix}`;
+      if (t < 1) {
+        requestAnimationFrame(frame);
+      } else {
+        el.textContent = `${target.toFixed(decimals)}${suffix}`;
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  if (!reducedMotion && 'IntersectionObserver' in window) {
+    const inViewObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-inview');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14, rootMargin: '0px 0px -36px 0px' }
+    );
+
+    lineContainers.forEach((el) => inViewObserver.observe(el));
+    fadeBlocks.forEach((el) => inViewObserver.observe(el));
+
+    const counterObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            runCounter(entry.target);
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.5 }
+    );
+
+    counters.forEach((el) => counterObserver.observe(el));
+  } else {
+    lineContainers.forEach((el) => el.classList.add('is-inview'));
+    fadeBlocks.forEach((el) => el.classList.add('is-inview'));
+  }
+
+  // 6. Prepare Scroll-Scrubbed Manifesto Words
+  let scrubWords = [];
+  if (scrubText && !reducedMotion) {
+    const rawWords = (scrubText.textContent || '').trim().split(/\s+/);
+    scrubText.innerHTML = rawWords
+      .map((w) => `<span class="scrub-word" style="opacity:0.24">${w}</span>`)
+      .join(' ');
+    scrubWords = Array.from(scrubText.querySelectorAll('.scrub-word'));
+  }
+
+  // 7. Unified Scroll Engine (Smart Navbar, Reading Line, Expanding Showreel, Parallax, Word Scrub)
+  let lastScrollY = window.scrollY || 0;
+  let scrollVelocity = 0;
+  let scrollTicking = false;
+  const parallaxItems = document.querySelectorAll('[data-parallax]');
+
+  function onScrollFrame() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+    const vh = window.innerHeight || 1;
+    const docH = document.documentElement.scrollHeight - vh;
+
+    // Header hide on down-scroll, reveal on up-scroll
+    if (siteHeader) {
+      const delta = y - lastScrollY;
+      scrollVelocity = delta;
+      if (y > 140 && delta > 6) {
+        siteHeader.classList.add('is-hidden');
+      } else if (delta < -6 || y <= 140) {
+        siteHeader.classList.remove('is-hidden');
+      }
+    }
+    lastScrollY = y;
+
+    // Reading progress hairline
+    if (scrollLine) {
+      const progress = docH > 0 ? Math.min(Math.max(y / docH, 0), 1) : 0;
+      scrollLine.style.transform = `scaleX(${progress.toFixed(4)})`;
+    }
+
+    if (!reducedMotion) {
+      // Scroll-expanding Showreel stage (0.92 -> 1.00)
+      if (showreelStage) {
+        const rect = showreelStage.getBoundingClientRect();
+        const enterRatio = Math.min(Math.max((vh - rect.top) / (vh * 0.85), 0), 1);
+        const scale = 0.92 + enterRatio * 0.08;
+        showreelStage.style.transform = `scale(${scale.toFixed(4)})`;
+      }
+
+      // Subtle vertical parallax on Case Study inner frames
+      parallaxItems.forEach((item) => {
+        const rect = item.getBoundingClientRect();
+        if (rect.bottom > 0 && rect.top < vh) {
+          const speed = parseFloat(item.getAttribute('data-parallax') || '0.06');
+          const centerOffset = (rect.top + rect.height * 0.5 - vh * 0.5) * -speed;
+          item.style.transform = `translate3d(0, ${centerOffset.toFixed(1)}px, 0)`;
+        }
+      });
+
+      // Scroll-scrubbed Manifesto words illumination
+      if (scrubText && scrubWords.length > 0) {
+        const rect = scrubText.getBoundingClientRect();
+        const startPoint = vh * 0.82;
+        const endPoint = vh * 0.28;
+        const totalProg = (startPoint - rect.top) / (startPoint - endPoint);
+        const clamped = Math.min(Math.max(totalProg, 0), 1);
+        const activeCount = Math.floor(clamped * scrubWords.length);
+
+        scrubWords.forEach((wordEl, idx) => {
+          wordEl.style.opacity = idx <= activeCount ? '1' : '0.24';
+        });
+      }
+    }
+
+    scrollTicking = false;
+  }
+
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!scrollTicking) {
+        requestAnimationFrame(onScrollFrame);
+        scrollTicking = true;
+      }
+    },
+    { passive: true }
+  );
+  onScrollFrame();
+
+  // 8. Continuous Seamless Marquee Loop (Reactive to scroll velocity)
+  if (marqueeTrack && !reducedMotion) {
+    let offset = 0;
+    let baseSpeed = 0.65;
+
+    function animateMarquee() {
+      const halfWidth = marqueeTrack.scrollWidth / 2;
+      const boost = Math.min(Math.abs(scrollVelocity) * 0.08, 2.8);
+      offset -= baseSpeed + boost;
+      scrollVelocity *= 0.9;
+
+      if (Math.abs(offset) >= halfWidth && halfWidth > 0) {
+        offset = 0;
+      }
+      marqueeTrack.style.transform = `translate3d(${offset.toFixed(2)}px, 0, 0)`;
+      requestAnimationFrame(animateMarquee);
+    }
+    requestAnimationFrame(animateMarquee);
+  }
+
+  // 9. Custom Smooth Cursor Follower on Case Studies & Magnetic Buttons
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (finePointer && !reducedMotion && caseCursor) {
+    let mouseX = 0;
+    let mouseY = 0;
+    let curX = 0;
+    let curY = 0;
+    let cursorActive = false;
+
+    window.addEventListener(
+      'mousemove',
+      (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+      },
+      { passive: true }
+    );
+
+    function renderCursor() {
+      curX += (mouseX - curX) * 0.18;
+      curY += (mouseY - curY) * 0.18;
+      if (cursorActive) {
+        caseCursor.style.left = `${curX.toFixed(1)}px`;
+        caseCursor.style.top = `${curY.toFixed(1)}px`;
+      }
+      requestAnimationFrame(renderCursor);
+    }
+    requestAnimationFrame(renderCursor);
+
+    document.querySelectorAll('[data-case-card]').forEach((card) => {
+      card.addEventListener('mouseenter', () => {
+        cursorActive = true;
+        caseCursor.classList.add('is-active');
+      });
+      card.addEventListener('mouseleave', () => {
+        cursorActive = false;
+        caseCursor.classList.remove('is-active');
+      });
+    });
+
+    // Subtle Magnetic Pull on Primary Buttons
+    document.querySelectorAll('.btn-magnetic').forEach((btn) => {
+      btn.addEventListener('mousemove', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const x = (e.clientX - rect.left - rect.width / 2) * 0.16;
+        const y = (e.clientY - rect.top - rect.height / 2) * 0.22;
+        btn.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = 'translate3d(0, 0, 0)';
+      });
+    });
+  }
+
+  // 10. Interactive Services Accordion
+  document.querySelectorAll('.service-trigger').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const parent = trigger.closest('.service-item');
+      const panel = trigger.nextElementSibling;
+      const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+      const next = !isOpen;
+
+      trigger.setAttribute('aria-expanded', String(next));
+      if (parent) parent.classList.toggle('is-open', next);
+      if (panel) panel.setAttribute('aria-hidden', String(!next));
+    });
+  });
+
+  // 11. Scroll-Spy Active Nav State
+  const sections = document.querySelectorAll('[data-section]');
+  const navMap = new Map();
+  document.querySelectorAll('[data-nav]').forEach((a) => {
+    navMap.set(a.getAttribute('data-nav'), a);
+  });
+
+  if ('IntersectionObserver' in window && sections.length > 0) {
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const key = entry.target.getAttribute('data-section');
+            navMap.forEach((link, id) => {
+              link.classList.toggle('is-active', id === key);
+            });
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+    );
+    sections.forEach((s) => spy.observe(s));
+  }
+
+  // 12. Copy Email Button
+  if (copyEmailBtn && copyEmailLabel) {
+    const email = copyEmailBtn.getAttribute('data-email') || 'zetheron.id@gmail.com';
+    copyEmailBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        copyEmailLabel.textContent = 'Email tersalin!';
+        copyEmailLabel.setAttribute('data-text', 'Email tersalin!');
+        setTimeout(() => {
+          copyEmailLabel.textContent = email;
+          copyEmailLabel.setAttribute('data-text', email);
+        }, 2000);
+      } catch {
+        window.location.href = `mailto:${email}`;
+      }
+    });
+  }
+
+  // 13. Project Inquiry Form
+  if (contactForm && formStatus) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(contactForm);
+      const name = String(fd.get('name') || '').trim();
+      const email = String(fd.get('email') || '').trim();
+      const service = String(fd.get('service') || '').trim();
+      const budget = String(fd.get('budget') || '').trim();
+      const message = String(fd.get('message') || '').trim();
+
+      const subject = encodeURIComponent(`[Brief Proyek] ${service} — ${name}`);
+      const body = encodeURIComponent(
+        `Halo Zetheron,\n\nNama: ${name}\nEmail: ${email}\nKebutuhan: ${service}\nTimeline: ${budget}\n\nRingkasan Proyek:\n${message}`
+      );
+
+      formStatus.textContent = 'Menyiapkan draf email proyek Anda...';
+      window.location.href = `mailto:zetheron.id@gmail.com?subject=${subject}&body=${body}`;
+      contactForm.reset();
+    });
+  }
+})();
+</file>
+
+<file path="SKILL.md">
+---
+name: anti-ai-slop-ui-ux
+description: Menghasilkan antarmuka web UI/UX yang terarah, berkarakter, dan bebas pola generik AI slop saat membuat, mengubah, atau mengaudit kode antarmuka.
+---
+
+# UI/UX Anti-AI-Slop Guidelines
+
+## 1. Arah Desain & Konsistensi
+- Tentukan satu arah estetika yang jelas sebelum menulis kode (misalnya: editorial, brutalist, high-density utility, atau minimalis hangat).
+- Pertahankan arah desain yang sudah dipilih; hindari merombak menjadi gaya netral atau generik.
+- Gunakan ukuran piksel, token warna, dan skala tipografi yang konsisten di seluruh komponen.
+
+## 2. Larangan Klise "AI Slop"
+- **Jangan** gunakan hero section terpusat dengan teks gradasi ungu/biru/neon.
+- **Jangan** pasang pill badge mengambang dengan emoji ✨ atau dekorasi berlebihan.
+- **Jangan** buat layout 3 kolom berisi kartu identik dengan tinggi seragam dan ikon hiasan generik.
+- **Jangan** pakai *backdrop-blur glassmorphism* berlebihan jika permukaan solid lebih mudah dibaca.
+- **Jangan** gunakan teks placeholder atau copywriting marketing klise khas AI.
+
+## 3. Tipografi & Kontras
+- Hindari ketergantungan default pada font pasaran tanpa pertimbangan; pilih pasangan font yang sesuai karakter produk.
+- Pastikan kontras teks memenuhi standar keterbacaan (minimal 4.5:1 untuk teks isi).
+- Hindari penggunaan warna abu-abu redup (`#6B7280`) untuk teks penting di atas latar belakang gelap.
+
+## 4. Layout, Spacing, & Motion
+- Utamakan hierarki visual yang jelas, asimetri yang disengaja, dan *whitespace* yang bernapas.
+- Hindari animasi *bounce* atau *floating* yang berlebihan; gunakan transisi mikro yang halus dan responsif.
+
+## 5. Checklist Audit Sebelum Selesai
+- Periksa ulang apakah tata letak terlihat seperti template SaaS generik.
+- Pastikan setiap komponen memiliki fungsi jelas, jarak antar-elemen konsisten, dan responsif di layar kecil maupun besar.
+</file>
+
+<file path="styles.css">
+/* ==========================================================================
+   Aesthetic Direction: Outcrowd-Inspired Kinetic Digital Studio
+   - High-contrast obsidian (#08090C) & stark studio alabaster (#F5F5F2)
+   - Tight-tracked geometric display typography (Space Grotesk + Plus Jakarta)
+   - Zero AI-slop: Solid surfaces, asymmetric showcases, WCAG AA+ contrast
+   - Signature Motion: Split-line masks, dual-layer rolling text, scroll-scale
+     showreel, cursor case follower, & scroll-scrubbed manifesto
+   ========================================================================== */
+
+:root {
+  /* Default Dark Studio Palette (WCAG AA/AAA Verified) */
+  --bg: #08090c;
+  --bg-elevated: #111319;
+  --bg-panel: #161922;
+  --fg: #f5f5f2;              /* ~18.4:1 on --bg */
+  --fg-secondary: #b9bec9;    /* ~10.6:1 on --bg (Crisp silver, never dim gray) */
+  --fg-muted: #9298a6;        /* ~6.8:1 on --bg */
+  --line: #232733;
+  --line-strong: #3a4052;
+  --accent: #ff5733;          /* ~5.9:1 on --bg */
+  --on-accent: #08090c;
+
+  /* Contrast Light Section Tokens */
+  --contrast-bg: #f4f3ef;
+  --contrast-fg: #0a0b0e;     /* ~18.1:1 */
+  --contrast-muted: #454954;  /* ~8.6:1 */
+  --contrast-line: #d4d2ca;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing Scale (8px baseline) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 112px;
+
+  --wrap: 1240px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme='light'] {
+  --bg: #f5f5f2;
+  --bg-elevated: #eae9e4;
+  --bg-panel: #ffffff;
+  --fg: #090a0d;              /* ~18.4:1 on --bg */
+  --fg-secondary: #383c45;    /* ~10.2:1 on --bg */
+  --fg-muted: #525763;        /* ~6.7:1 on --bg */
+  --line: #d8d7d0;
+  --line-strong: #b2b0a6;
+  --accent: #c93312;          /* ~5.6:1 on --bg */
+  --on-accent: #ffffff;
+
+  --contrast-bg: #0b0d12;
+  --contrast-fg: #f5f5f2;
+  --contrast-muted: #b8bdc8;
+  --contrast-line: #252936;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 260ms var(--ease-snappy), color 260ms var(--ease-snappy);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: var(--s-3);
+  background: var(--fg);
+  color: var(--bg);
+  padding: var(--s-2) var(--s-4);
+  z-index: 200;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: var(--s-4);
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--s-6);
+}
+
+.mono-index {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Signature Outcrowd Motion Primitives
+   1. Split-Line Masked Text Reveal
+   2. Fade-Up Blocks
+   3. Dual-Layer Rolling Text Links & Buttons
+   4. Custom Case Study Cursor Follower
+   ========================================================================== */
+.line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.line-inner {
+  display: block;
+}
+
+html.js-motion .line-inner {
+  transform: translateY(110%);
+  transition: transform 820ms var(--ease-out-expo) var(--line-delay, 0ms);
+  will-change: transform;
+}
+
+html.js-motion .is-inview .line-inner,
+html.js-motion .line-inner.is-inview {
+  transform: translateY(0);
+}
+
+html.js-motion [data-fade] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 680ms var(--ease-out-expo) var(--delay, 0ms),
+    transform 680ms var(--ease-out-expo) var(--delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-motion [data-fade].is-inview {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Dual-Layer Rolling Text (Outcrowd Webflow Hover Signature) */
+.roll-wrap {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+
+.roll-wrap::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 105%;
+  width: 100%;
+  transition: transform 340ms var(--ease-out-expo);
+}
+
+.roll-wrap {
+  transition: transform 340ms var(--ease-out-expo);
+}
+
+.btn-cta:hover .roll-wrap,
+.btn-primary:hover .roll-wrap,
+.btn-outline:hover .roll-wrap {
+  transform: translateY(-105%);
+}
+
+.roll-link {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.25;
+}
+
+.roll-link span {
+  display: inline-block;
+  position: relative;
+  transition: transform 320ms var(--ease-out-expo);
+}
+
+.roll-link span::after {
+  content: attr(data-clone);
+  position: absolute;
+  left: 0;
+  top: 110%;
+  color: var(--accent);
+}
+
+.roll-link:hover span {
+  transform: translateY(-110%);
+}
+
+/* Custom Cursor Follower */
+.case-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 120;
+  pointer-events: none;
+  padding: 10px 16px;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transform: translate3d(-50%, -50%, 0) scale(0.75);
+  transition: opacity 200ms var(--ease-snappy), transform 240ms var(--ease-out-expo);
+}
+
+.case-cursor.is-active {
+  opacity: 1;
+  transform: translate3d(-50%, -50%, 0) scale(1);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .case-cursor {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Solid Smart Header
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--line);
+  transition: transform 360ms var(--ease-out-expo), background-color 260ms var(--ease-snappy);
+}
+
+.site-header.is-hidden {
+  transform: translateY(-100%);
+}
+
+.header-inner {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-5);
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.logo-mark {
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent);
+  display: inline-block;
+  transition: transform 300ms var(--ease-out-expo);
+}
+
+.brand-logo:hover .logo-mark {
+  transform: rotate(45deg) scale(1.1);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--fg-secondary);
+}
+
+.main-nav a.is-active {
+  color: var(--fg);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease-snappy);
+}
+
+.theme-btn:hover {
+  border-color: var(--line-strong);
+}
+
+.theme-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--fg);
+  transition: transform 280ms var(--ease-out-expo);
+}
+
+.theme-btn:hover .theme-dot {
+  transform: scale(1.25);
+  background-color: var(--accent);
+}
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  background-color: var(--fg);
+  color: var(--bg);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 220ms var(--ease-snappy), color 220ms var(--ease-snappy), transform 200ms var(--ease-out-expo);
+}
+
+.btn-cta:hover {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.menu-btn {
+  display: none;
+  height: 40px;
+  padding: 0 14px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.scroll-line {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Hero Section + Scroll-Expanding Showreel Stage
+   ========================================================================== */
+.hero-section {
+  padding: var(--s-8) 0 var(--s-9);
+}
+
+.hero-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding-bottom: var(--s-5);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--s-7);
+}
+
+.mono-status {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--fg-secondary);
+}
+
+.hero-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.65rem, 6.8vw, 6.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  margin-bottom: var(--s-7);
+}
+
+.accent-word {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.hero-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--s-7);
+  align-items: end;
+  margin-bottom: var(--s-8);
+}
+
+.hero-lead {
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  color: var(--fg-secondary);
+  max-width: 54ch;
+}
+
+.hero-cta-col {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--s-3);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 28px;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 1px solid var(--accent);
+  cursor: pointer;
+  transition: background-color 220ms var(--ease-snappy), color 220ms var(--ease-snappy), border-color 220ms var(--ease-snappy), transform 200ms var(--ease-out-expo);
+}
+
+.btn-primary:hover {
+  background-color: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.btn-icon {
+  transition: transform 220ms var(--ease-out-expo);
+}
+
+.btn-primary:hover .btn-icon {
+  transform: translateX(4px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 22px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease-snappy);
+}
+
+.btn-outline:hover {
+  border-color: var(--fg);
+}
+
+.copy-tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  padding: 3px 7px;
+  border: 1px solid var(--line-strong);
+  color: var(--fg-muted);
+}
+
+/* Scroll-Expanding Showreel Stage */
+.showreel-outer {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--s-4);
+}
+
+.showreel-stage {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  padding: var(--s-5);
+  transform: scale(0.92);
+  transform-origin: center top;
+  will-change: transform;
+  transition: border-color 250ms var(--ease-snappy);
+}
+
+.showreel-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--s-5);
+}
+
+.reel-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: var(--s-5);
+}
+
+.reel-panel {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--line);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px;
+}
+
+.reel-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.reel-big-metric {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  margin: var(--s-5) 0;
+}
+
+.metric-val {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 6vw, 5.2rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.metric-unit {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+/* Animated Kinetic Bars inside Showreel */
+.reel-wave {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: end;
+  gap: 8px;
+  height: 76px;
+}
+
+.reel-wave span {
+  display: block;
+  width: 100%;
+  background-color: var(--fg);
+  opacity: 0.2;
+  height: 35%;
+  animation: wavePulse 2.8s ease-in-out infinite;
+}
+
+.reel-wave span:nth-child(2n) { animation-delay: 0.25s; height: 62%; }
+.reel-wave span:nth-child(3n) { animation-delay: 0.5s; height: 85%; opacity: 0.55; }
+.reel-wave span:nth-child(4n) { animation-delay: 0.75s; height: 100%; background-color: var(--accent); opacity: 0.9; }
+
+@keyframes wavePulse {
+  0%, 100% { transform: scaleY(0.65); transform-origin: bottom; }
+  50% { transform: scaleY(1); transform-origin: bottom; }
+}
+
+.reel-stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: var(--s-5) 0;
+}
+
+.reel-stack-tags li {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  color: var(--fg-secondary);
+}
+
+.reel-live-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  color: var(--fg-secondary);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--line);
+}
+
+.pulse-square {
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent);
+}
+
+/* ==========================================================================
+   Kinetic Marquee Band
+   ========================================================================== */
+.marquee-band {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+  overflow: hidden;
+  background-color: var(--bg-elevated);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  padding-right: var(--s-6);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.marquee-group .sep {
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   01 / Asymmetric Case Studies Showcase
+   ========================================================================== */
+.section-cases {
+  padding: var(--s-9) 0;
+}
+
+.section-header-row {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--s-6);
+  align-items: start;
+  margin-bottom: var(--s-8);
+}
+
+.section-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 4.4vw, 3.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.cases-row-asymmetric {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--s-6);
+  margin-bottom: var(--s-8);
+}
+
+.case-col-7 {
+  grid-column: 1 / span 7;
+}
+
+.case-col-5 {
+  grid-column: 8 / span 5;
+}
+
+.case-offset {
+  margin-top: 96px;
+}
+
+.case-col-12 {
+  width: 100%;
+}
+
+.case-link {
+  display: block;
+}
+
+.case-media {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  min-height: 420px;
+  display: flex;
+  align-items: stretch;
+}
+
+.case-media-wide {
+  min-height: 360px;
+}
+
+.theme-vermilion {
+  background-color: #1c1210;
+  color: #f7f4f0;
+}
+
+.theme-slate {
+  background-color: #121722;
+  color: #f2f5fa;
+}
+
+.theme-ivory {
+  background-color: #eae7df;
+  color: #111215;
+}
+
+.case-parallax {
+  width: 100%;
+  padding: var(--s-7);
+  display: flex;
+  align-items: stretch;
+  transition: transform 620ms var(--ease-out-expo);
+  will-change: transform;
+}
+
+.case-link:hover .case-parallax {
+  transform: scale(1.03);
+}
+
+.ui-artboard {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.24);
+}
+
+.theme-ivory .ui-artboard {
+  border-color: rgba(17, 18, 21, 0.18);
+  background-color: #f7f5f0;
+}
+
+.art-head {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.78;
+}
+
+.art-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  max-width: 18ch;
+  margin: var(--s-6) 0;
+}
+
+.art-metrics {
+  display: flex;
+  gap: var(--s-7);
+  padding-top: var(--s-4);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.art-metrics small {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.art-metrics strong {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: #ff6b4a;
+}
+
+.art-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 140px;
+  margin: var(--s-6) 0;
+}
+
+.art-bars span {
+  flex: 1;
+  background-color: #d8e0f0;
+  opacity: 0.25;
+}
+
+.art-bars span:last-child {
+  background-color: #ff5733;
+  opacity: 1;
+}
+
+.art-foot-stat {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding-top: var(--s-3);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.artboard-wide {
+  flex-direction: row;
+  align-items: flex-end;
+  gap: var(--s-7);
+}
+
+.wide-left {
+  flex: 1.3;
+}
+
+.art-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #b53012;
+  margin-bottom: var(--s-3);
+}
+
+.wide-left h4 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.wide-right {
+  flex: 0.7;
+  display: flex;
+  gap: var(--s-6);
+  justify-content: flex-end;
+}
+
+.stat-block span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #4d5159;
+  margin-bottom: 4px;
+}
+
+.stat-block strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+
+.case-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--s-4);
+  padding-top: var(--s-4);
+}
+
+.case-title-group h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  transition: color 180ms var(--ease-snappy);
+}
+
+.case-link:hover .case-title-group h3 {
+  color: var(--accent);
+}
+
+.case-title-group p {
+  font-size: 0.95rem;
+  color: var(--fg-secondary);
+}
+
+.case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.case-tags li {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  color: var(--fg-muted);
+}
+
+/* ==========================================================================
+   02 / High-Contrast Surface Shift Section (Scroll-Scrubbed Manifesto)
+   ========================================================================== */
+.section-light {
+  background-color: var(--contrast-bg);
+  color: var(--contrast-fg);
+  padding: var(--s-9) 0;
+}
+
+.section-light .mono-index {
+  color: var(--contrast-muted);
+}
+
+.manifesto-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--s-6);
+  margin-bottom: var(--s-8);
+}
+
+.scrub-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.6vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+}
+
+.scrub-word {
+  transition: opacity 220ms linear;
+}
+
+.metrics-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 0.9fr;
+  gap: var(--s-6);
+  padding-top: var(--s-7);
+  border-top: 1px solid var(--contrast-line);
+}
+
+.metric-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.metric-num {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric-caption {
+  font-size: 0.95rem;
+  color: var(--contrast-muted);
+  max-width: 30ch;
+}
+
+/* ==========================================================================
+   03 / Capabilities Interactive Accordion Rows
+   ========================================================================== */
+.section-services {
+  padding: var(--s-9) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.service-accordion {
+  border-top: 1px solid var(--line-strong);
+}
+
+.service-item {
+  border-bottom: 1px solid var(--line);
+  transition: background-color 220ms var(--ease-snappy);
+}
+
+.service-item:hover {
+  background-color: var(--bg-elevated);
+}
+
+.service-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 72px 1fr auto 48px;
+  gap: var(--s-5);
+  align-items: center;
+  padding: var(--s-6) var(--s-4);
+  cursor: pointer;
+}
+
+.srv-index {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.srv-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  transition: transform 240ms var(--ease-out-expo);
+}
+
+.service-trigger:hover .srv-name {
+  transform: translateX(6px);
+}
+
+.srv-duration {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+  letter-spacing: 0.06em;
+}
+
+.srv-icon {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  text-align: right;
+  color: var(--fg-secondary);
+  transition: transform 280ms var(--ease-out-expo), color 180ms var(--ease-snappy);
+}
+
+.service-item.is-open .srv-icon {
+  transform: rotate(45deg);
+  color: var(--accent);
+}
+
+.service-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 360ms var(--ease-out-expo),
+    opacity 280ms var(--ease-out-expo);
+}
+
+.service-item.is-open .service-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.service-panel-inner {
+  overflow: hidden;
+  padding: 0 var(--s-4) 0 calc(72px + var(--s-5) + var(--s-4));
+}
+
+.service-panel-inner p {
+  font-size: 1rem;
+  color: var(--fg-secondary);
+  max-width: 64ch;
+  margin-bottom: var(--s-5);
+}
+
+.srv-deliverables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: var(--s-6);
+}
+
+.srv-deliverables li {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 6px 12px;
+  background-color: var(--bg-panel);
+  border: 1px solid var(--line-strong);
+  color: var(--fg);
+}
+
+/* ==========================================================================
+   04 / Workflow Sticky Split
+   ========================================================================== */
+.section-workflow {
+  padding: var(--s-9) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--s-8);
+  align-items: start;
+}
+
+.workflow-sticky {
+  position: sticky;
+  top: 104px;
+}
+
+.workflow-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: var(--s-4) 0 var(--s-7);
+}
+
+.client-quote {
+  padding: var(--s-6);
+  background-color: var(--bg-elevated);
+  border-left: 3px solid var(--accent);
+}
+
+.client-quote p {
+  font-size: 1.05rem;
+  color: var(--fg);
+  margin-bottom: var(--s-4);
+}
+
+.client-quote footer {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.client-quote footer span {
+  color: var(--fg-muted);
+}
+
+.workflow-steps li {
+  padding: var(--s-6) 0;
+  border-top: 1px solid var(--line);
+}
+
+.wf-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: var(--s-2);
+}
+
+.workflow-steps h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: var(--s-2);
+}
+
+.workflow-steps p {
+  color: var(--fg-secondary);
+  max-width: 56ch;
+}
+
+/* ==========================================================================
+   05 / Oversized Outcrowd Contact & Footer
+   ========================================================================== */
+.section-contact {
+  padding: var(--s-9) 0;
+}
+
+.contact-hero {
+  margin-bottom: var(--s-8);
+}
+
+.contact-giant {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6.8vw, 5.8rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  margin-top: var(--s-4);
+}
+
+.contact-split {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: var(--s-8);
+  align-items: start;
+}
+
+.contact-intro {
+  font-size: 1.05rem;
+  color: var(--fg-secondary);
+  margin-bottom: var(--s-7);
+}
+
+.direct-channels {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.channel-block {
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.channel-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  transition: color 180ms var(--ease-snappy), transform 200ms var(--ease-out-expo);
+}
+
+.channel-link:hover {
+  color: var(--accent);
+  transform: translateX(4px);
+}
+
+.channel-socials {
+  display: flex;
+  gap: var(--s-5);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--fg-secondary);
+}
+
+.project-form {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--line);
+  padding: var(--s-7);
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-5);
+}
+
+.input-wrap {
+  margin-bottom: var(--s-5);
+}
+
+.input-wrap label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--fg-muted);
+  margin-bottom: var(--s-2);
+}
+
+.input-wrap input,
+.input-wrap select,
+.input-wrap textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--line-strong);
+  color: var(--fg);
+  font-size: 0.95rem;
+  border-radius: 0;
+  transition: border-color 180ms var(--ease-snappy);
+}
+
+.input-wrap input::placeholder,
+.input-wrap textarea::placeholder {
+  color: var(--fg-muted);
+}
+
+.input-wrap input:focus,
+.input-wrap select:focus,
+.input-wrap textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  border-color: var(--accent);
+}
+
+.form-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.form-msg {
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: var(--s-6) 0;
+}
+
+.footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-4);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--fg-muted);
+}
+
+/* ==========================================================================
+   Reduced Motion Support
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .showreel-stage {
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-bottom-grid,
+  .reel-grid,
+  .section-header-row,
+  .manifesto-grid,
+  .metrics-strip,
+  .workflow-grid,
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta-col {
+    justify-content: flex-start;
+  }
+
+  .cases-row-asymmetric {
+    grid-template-columns: 1fr;
+  }
+
+  .case-col-7,
+  .case-col-5 {
+    grid-column: 1 / -1;
+  }
+
+  .case-offset {
+    margin-top: 0;
+  }
+
+  .artboard-wide {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wide-right {
+    justify-content: flex-start;
+  }
+
+  .workflow-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  .wrap {
+    padding: 0 var(--s-4);
+  }
+
+  .hero-section,
+  .section-cases,
+  .section-light,
+  .section-services,
+  .section-workflow,
+  .section-contact {
+    padding: var(--s-8) 0;
+  }
+
+  .hide-sm {
+    display: none;
+  }
+
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--line-strong);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--s-5);
+    gap: var(--s-4);
+  }
+
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .service-trigger {
+    grid-template-columns: 40px 1fr 32px;
+    padding: var(--s-5) var(--s-2);
+  }
+
+  .srv-duration {
+    display: none;
+  }
+
+  .service-panel-inner {
+    padding-left: var(--s-2);
+  }
+
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .project-form {
+    padding: var(--s-5);
+  }
+}
+</file>
+
+</files>
